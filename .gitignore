@@ -1,0 +1,14 @@
+# 临时下载、构建与压缩包产物（二进制发布包托管在 GitHub Releases）
+*.zip
+*.7z
+*.rar
+*.gma
+_audit/
+_staging/
+tmp/
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

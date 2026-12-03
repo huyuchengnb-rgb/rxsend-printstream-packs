@@ -1,0 +1,83 @@
+name: 枪械涂装与游戏内异常反馈
+description: 反馈涂装未生效、贴图紫黑格、珠光/反光异常、同路径冲突、配件显示或安装脚本问题
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前请先确认已彻底退出并重启 Garry's Mod，且 `garrysmod/addons/` 中没有同时安装同一把枪的 ZIP 文件夹版与 `.gma` 版（或残留其他旧涂装包）。
+
+  - type: dropdown
+    id: pack
+    attributes:
+      label: 涉及哪款枪械涂装
+      options:
+        - 沙漠之鹰 · 前段细节版 (desert-eagle-printstream)
+        - SQ300 · 花纹版 (sq300-printstream)
+        - 法玛斯 · 细节版 (famas-printstream)
+        - 三枪合集 / 安装或校验脚本问题
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install_format
+    attributes:
+      label: 安装格式
+      options:
+        - ZIP 目录版（单枪 ZIP 或三枪合集解压）
+        - GMA 单文件版（.gma 直接放入 addons）
+        - 使用仓库 scripts/install-printstream-packs.ps1 脚本安装
+        - 其他 / 不确定
+    validations:
+      required: true
+
+  - type: input
+    id: release_version
+    attributes:
+      label: 发布版本
+      placeholder: 例如 v1.0.0
+      value: v1.0.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 复现环境
+      options:
+        - RXSend / MIO 在线服务器
+        - 本机 Garry's Mod 单人 / 局域网测试
+        - 安装或校验阶段（尚未进游戏）
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: symptoms
+    attributes:
+      label: 异常现象（可多选）
+      options:
+        - label: 涂装未生效（仍显示原版枪械贴图）
+        - label: 紫黑格贴图 / 局部贴图缺失
+        - label: 第一人称与世界模型表现不一致
+        - label: 珠光、高光或暗部反光表现异常
+        - label: 特定瞄具 / 消音器 / 配件组合显示异常
+        - label: 安装脚本或校验脚本报错
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 详细描述与复现步骤
+      description: 请说明具体枪型、挂载的配件（瞄具/消音器等）、地图光照条件，并尽量粘贴游戏内截图。
+      placeholder: 例如：在 RXSend 服务器中装备 SQ300 并挂载某瞄具时，局部贴图出现……
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 自查清单
+      options:
+        - label: 已确认订阅 RX Breach Weapons（如使用 SQ300，亦已订阅 RX Breach Characters）
+        - label: 已移出同一枪型的旧涂装，且未同时保留同一枪型的目录版与 GMA 版
+        - label: 已核对下载文件的 SHA-256 或运行 verify-release.ps1 校验通过

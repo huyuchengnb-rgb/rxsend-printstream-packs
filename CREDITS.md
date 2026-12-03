@@ -1,8 +1,33 @@
-# 素材署名
+# 素材署名与许可说明（Credits & Licensing）
 
-- 原武器模型、动画、UV 和基础材质来自 RX Breach Weapons，工坊上传者为「随波逐流」。三款涂装以该内容为运行依赖。 [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)
-- SQ300 的机械瞄具继续引用 Breach Characters 提供的共享贴图。 [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)
-- 印花集的设计语言参考 JTPNZ 的 PRINTSTREAM。SQ300 和法玛斯的几何印花按照各自的原模型 UV 绘制，底色处理基于原 RX 纹理。 [JTPNZ 的 M4A1-S | PRINTSTREAM](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399)
-- 沙漠之鹰前段细节版使用本地供体「m4a1s印花集替换FATE （无瞄具圆框）V1.2」的局部条码、虹彩和印刷图样，在沙鹰 UV 上重新烘焙。沙鹰外观参考 JTPNZ 的 Desert Eagle | PRINTSTREAM。 [JTPNZ 的沙漠之鹰印花集](https://steamcommunity.com/sharedfiles/filedetails/?id=2117463607)
+本仓库为面向 **Garry's Mod（RXSend / MIO）** 的玩家自制客户端枪械涂装美化合集，**仅限非商业交流与个人客户端使用**。
 
-发行包内容为适配后的材质文件。游戏及第三方素材权利归各自的权利人。
+不同组成部分分别适用其各自权利人指定的条款，请勿将单一开源许可证套用到全部二进制贴图或第三方设计资产。
+
+---
+
+## 1. 上游设计参考与供体素材
+
+| 本合集涂装 | 发行版本 | 设计参考 / 供体来源 | 来源链接 | 本合集所作适配改动 |
+| :--- | :--- | :--- | :--- | :--- |
+| **沙漠之鹰** | 前段细节版 | 外观参考 JTPNZ 的 *Desert Eagle \| PRINTSTREAM*；局部条码、虹彩与印刷图样取自本地供体「m4a1s印花集替换FATE（无瞄具圆框）V1.2」 | [Steam Workshop #2117463607](https://steamcommunity.com/sharedfiles/filedetails/?id=2117463607) | 按原 RX 沙鹰 UV 重新烘焙，白色滑套下缘补细条码与虹彩短条，黑色前机匣补充分节与边线，配套独立陶瓷高光与虹彩反射贴图（`models/rx_de_ceramic_arc/`） |
+| **SQ300** | 花纹版 | 印花集设计语言参考 JTPNZ 的 *M4A1-S \| PRINTSTREAM*；底色处理基于原 RX 武器纹理 | [Steam Workshop #2111422399](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) | 按 SQ300 原模型 UV 独立绘制冷白/石墨黑双色及几何印花，覆盖上下机匣、弹匣、消音器与机械瞄具（保留原瞄准点），配套独立珠光贴图（`models/rx_sq300_printstream/`） |
+| **法玛斯** | 细节版 | 印花集设计语言参考 JTPNZ 的 *M4A1-S \| PRINTSTREAM*；底色处理基于原 RX 武器纹理 | [Steam Workshop #2111422399](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) | 按法玛斯原模型 UV 绘制提把、护木、枪托、握把、弹匣与顶部印花细节，调整塑料/金属双材质参数并配套独立珠光贴图（`models/rx_famas_printstream/`） |
+
+---
+
+## 2. 运行依赖资源
+
+本合集仅包含适配后的客户端材质文件（`.vtf` / `.vmt`），不包含原版武器模型、动画、音效或共享贴图；运行时需通过 Steam 创意工坊挂载以下原版资源（正常进入 RXSend / MIO 服务器通常已自动订阅）：
+
+- **RX Breach Weapons**（工坊上传者：随波逐流）— 原武器模型、动画、UV 与基础材质：[Steam Workshop #3432043114](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)
+- **RX Breach Characters** — SQ300 机械瞄具继续引用的共享高光与光照贴图：[Steam Workshop #3432036871](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)
+
+---
+
+## 3. 仓库文档与脚本的许可边界
+
+- **贴图、材质与 Release 压缩包 / GMA 资产**：原游戏资源、设计语言与第三方素材的权利归各自权利人所有；再分发或二次修改时，必须完整保留原始署名，并遵守对应来源的非商业及其他使用限制。
+- **本仓库内的文档与辅助脚本**（`README.md`、`CHANGELOG.md`、`CREDITS.md`、`scripts/*.ps1`）：允许以非商业方式自由使用、修改与分享，转载或二次引用请注明本仓库来源。
+
+如涉及任何权利人署名修正或下架请求，请提交 Issue 与仓库维护者联系处理。

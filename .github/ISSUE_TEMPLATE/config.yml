@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 下载最新美化包 (GitHub Releases)
+    url: https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest
+    about: 前往 Releases 页面下载三枪合集、单枪 ZIP / GMA 与 SHA256SUMS.txt
+  - name: 安装指南与常见问题排查
+    url: https://github.com/huyuchengnb-rgb/rxsend-printstream-packs#-%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97
+    about: 查看正确目录层级、ZIP / GMA 选择建议、依赖清单和一键安装脚本说明
