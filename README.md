@@ -9,7 +9,7 @@
 [![Game](https://img.shields.io/badge/Garry's%20Mod-RXSend%20%2F%20MIO-2f81f7?style=flat-square)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest)
 [![Packs](https://img.shields.io/badge/4%20款印花集-零路径冲突%20%7C%20ZIP%20%2F%20GMA-2da44e?style=flat-square)](#-下载与包体总览)
 
-<img src="preview/printstream-showcase.jpg" alt="RXSend / MIO 枪械印花集美化包合集预览：沙漠之鹰前段细节版、SQ300 花纹版、法玛斯细节版、AK-27" width="900" />
+<img src="preview/printstream-showcase-v2.jpg" alt="RXSend / MIO 枪械印花集美化包合集预览：沙漠之鹰前段细节版、SQ300 花纹版、法玛斯细节版、AK-27" width="900" />
 
 [下载四枪合集 (v1.2.0)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip) ·
 [单枪下载](#-下载与包体总览) ·
@@ -17,6 +17,8 @@
 [安装指南](#-安装指南) ·
 [常见问题](#-常见问题) ·
 [素材署名](CREDITS.md)
+
+📖 文档：[更新日志](CHANGELOG.md) · [AK-27 安装与改动](docs/ak27-printstream/安装与改动.md) · [AK-27 体积优化对比](docs/ak27-printstream/体积优化对比.md) · [素材署名](CREDITS.md)
 
 </div>
 
@@ -30,6 +32,17 @@
 - **可单选也可全装**：四款涂装各自使用独立的覆盖路径与辅助珠光贴图，**33 个材质文件零路径冲突**，可任意组合安装。
 - **ZIP / GMA 双格式发行**：提供超轻量 **四枪合集 ZIP（7.04 MB）**、单枪 **ZIP 目录版** 与免解压 **GMA 单文件版**，按需选择。
 - **可校验、可一键安装**：全部发布包均附带 [`SHA256SUMS.txt`](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/SHA256SUMS.txt)，仓库内置 Windows 一键安装 / 冲突扫描（同时支持扫描目录与 `.gma`）/ 完整性校验脚本。
+
+
+### 四款涂装速览
+
+| 枪型 | 适配武器 / 模型 | 主要覆盖部件 | 文件数 | 设计亮点 |
+| :--- | :--- | :--- | ---: | :--- |
+| **沙漠之鹰**（前段细节版） | 沙鹰（RX Breach Weapons） | 白色滑套、黑色前机匣、握把材质 | 5 | 白滑套下缘细条码 + 虹彩短条，独立陶瓷高光与虹彩贴图 |
+| **SQ300**（花纹版） | SQ300 突击步枪 | 上下机匣、弹匣、消音器、机瞄 | 11 | 冷白/石墨黑双色，斜十字与缺角方块几何印花，保留机瞄瞄点 |
+| **法玛斯**（细节版） | 法玛斯（FAMAS） | 提把、护木、枪托、弹匣、握把 | 4 | 几何折线与像素格 + 虹彩短条，区分塑料/金属材质高光 |
+| **AK-27**（CS2 印花集版） | `cw_kk_rx_ak27`（CI 战斗专家配枪，BO7 Kite） | 上机匣、下机匣、护木、弹匣、枪托、握把 | 13 | 经典 `XX`、描边交叉 X、准星图标、条码与粉彩镭射条，原生分辨率超轻量包体 |
+
 
 ---
 
@@ -80,6 +93,8 @@
 适配 `cw_kk_rx_ak27`（`role.Chaos_Raid_Specialist` 制式武器，BO7 Kite 模型），同样配发给 CI 护送小组指挥官与 GRU-CI 支援指挥官。珍珠白防尘盖配经典 `XX`、描边交叉 X、准星图标与 3 道粉彩镭射条，下机匣与握把采用碳黑撞色，弹匣、护木、枪托侧面同步覆盖，自带珠光高光反射。
 
 ![AK-27 印花集，GMod 三视图](preview/ak27-printstream.jpg)
+
+![AK-27 印花集，GMod 第一人称手持实拍](docs/ak27-printstream/preview/handheld.jpg)
 
 完整细节、配件/职业影响范围与包体瘦身记录： [安装与改动说明](docs/ak27-printstream/安装与改动.md) · [体积优化对比](docs/ak27-printstream/体积优化对比.md) · [第一人称实拍](docs/ak27-printstream/preview/handheld.jpg)
 

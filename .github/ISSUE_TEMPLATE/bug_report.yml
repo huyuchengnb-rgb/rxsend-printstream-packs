@@ -37,8 +37,8 @@ body:
     id: release_version
     attributes:
       label: 发布版本
-      placeholder: 例如 v1.0.0
-      value: v1.0.0
+      placeholder: 例如 v1.2.0
+      value: v1.2.0
     validations:
       required: true
 
