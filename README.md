@@ -11,7 +11,7 @@
 
 <img src="preview/printstream-showcase.jpg" alt="RXSend / MIO 枪械印花集美化包合集预览：沙漠之鹰前段细节版、SQ300 花纹版、法玛斯细节版、AK-27" width="900" />
 
-[下载四枪合集 (v1.1.0)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip) ·
+[下载四枪合集 (v1.2.0)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip) ·
 [单枪下载](#-下载与包体总览) ·
 [游戏预览](#-游戏预览) ·
 [安装指南](#-安装指南) ·
@@ -221,7 +221,7 @@ GarrysMod/
 
 ## ✅ 验证范围与完整性校验
 
-- **包体与载荷校验**：本次 v1.1.0 发行已通过 `scripts/verify-release.ps1` 核对全部 9 个发布包（4 个单枪 ZIP、4 个单枪 GMA、1 个四枪合集 ZIP）的 SHA-256 哈希、GMAD v3 文件头与材质载荷一致性，确认四款涂装共计 33 个材质文件**路径互不重叠**。安装脚本亦已在临时目录实测合集安装、切换格式与卸载。
+- **包体与载荷校验**：本次 v1.2.0 发行已通过 `scripts/verify-release.ps1` 核对全部 9 个发布包（4 个单枪 ZIP、4 个单枪 GMA、1 个四枪合集 ZIP）的 SHA-256 哈希、GMAD v3 文件头与材质载荷一致性，确认四款涂装共计 33 个材质文件**路径互不重叠**。安装脚本亦已在临时目录实测合集安装、切换格式与卸载。
 - **游戏测试边界**：四款涂装均已在独立 Garry's Mod 单人环境中检查第一人称与世界模型表现；**RXSend / MIO 联机服的实际挂载与配件组合效果待服内实测**。如在服内遇到贴图、反光或配件异常，欢迎通过 [Issue 模板](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/issues/new/choose) 附截图反馈。
 - **一键离线校验发布文件**：
 
