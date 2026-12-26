@@ -94,8 +94,6 @@
 
 ![AK-27 印花集，GMod 三视图](preview/ak27-printstream.jpg)
 
-![AK-27 印花集，GMod 第一人称手持实拍](docs/ak27-printstream/preview/handheld.jpg)
-
 完整细节、配件/职业影响范围与包体瘦身记录： [安装与改动说明](docs/ak27-printstream/安装与改动.md) · [体积优化对比](docs/ak27-printstream/体积优化对比.md) · [第一人称实拍](docs/ak27-printstream/preview/handheld.jpg)
 
 ---
