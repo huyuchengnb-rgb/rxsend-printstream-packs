@@ -1,0 +1,16 @@
+{
+  "zip_roundtrip_matches": true,
+  "gma_roundtrip_matches": true,
+  "payload_file_count": 2,
+  "addon_folder": "D:\\rx模组\\RX-UIU-FBI-KNIFE-PRINTSTREAM\\release\\UIU渗透者爪子刀 印花集",
+  "archives": {
+    "UIU渗透者爪子刀 印花集.zip": {
+      "bytes": 653961,
+      "sha256": "df011a60e3e7bdda0eefed42f772a086e25ec61b88f91444d94cd00ad8a5d697"
+    },
+    "UIU渗透者爪子刀 印花集.gma": {
+      "bytes": 5593244,
+      "sha256": "a69021e40f319b349bba8819f7440dea29c26d7ee90c75b894a3fe6b4afeea51"
+    }
+  }
+}

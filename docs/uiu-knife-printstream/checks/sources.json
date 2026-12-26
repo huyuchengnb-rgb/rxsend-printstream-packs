@@ -1,0 +1,121 @@
+{
+  "recorded_at": "2026-12-26T16:13:19+08:00",
+  "target": "UIU渗透者爪子刀（RXSEND · 特异事故处 UIU_Clocker 渗透者初始近战武器 weapon_fbi_knife）",
+  "gma": {
+    "path": "D:\\SteamLibrary\\steamapps\\workshop\\content\\4000\\3432036871\\gmpublisher.gma",
+    "bytes": 3079924851,
+    "addon_title": "[RXSEND Content] Breach Characters",
+    "workshop_id": "3432036871"
+  },
+  "entries": {
+    "materials/models/all_scp_models/fbi/weapons/hyper_rb.vmt": {
+      "bytes": 328,
+      "sha256": "dbc932be07b85a7c61dccb498498ff7c7717ad0f958e83be079bb6859d7c7239"
+    },
+    "materials/models/all_scp_models/fbi/weapons/hyper_rb_diff.vtf": {
+      "bytes": 2796424,
+      "sha256": "f7f500cedc83d7abe452af643fc98fefedf279defd1bd36aaef3ed13062f81b3"
+    },
+    "materials/models/all_scp_models/fbi/weapons/hyper_rb_exponent.vtf": {
+      "bytes": 2796424,
+      "sha256": "d4685c2665755013232728331fa6ffd7dd02818175212076a4841d459a114af6"
+    },
+    "materials/models/all_scp_models/fbi/weapons/hyper_rb_normal.vtf": {
+      "bytes": 1398336,
+      "sha256": "644c0ea4a877f79df244b0be80652a0097280895bfc9b2951399b95c24caf975"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vmt": {
+      "bytes": 296,
+      "sha256": "9a414cb307dcc4b2ed11b3ec777bbbaf61a726eaab3b053a3f6e246a98676bd4"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vtf": {
+      "bytes": 699296,
+      "sha256": "5c24471ad618a49a293aeb1022fcc7dab67de8d56706f33145fed33f66642cd5"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam_am_normal.vtf": {
+      "bytes": 349784,
+      "sha256": "0826334ebab2470d2412b89e174eec60a647604a4c1232cbf8819b7eca8b5f18"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam_ao.vtf": {
+      "bytes": 1398336,
+      "sha256": "5499bf48e2b3d835a83b8fe08d302a29aa8aec94b7166beea4a9c14e63650572"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam_exponent.vtf": {
+      "bytes": 43912,
+      "sha256": "0bc5cee5c243d754749ec54ffe181e0316799c5dca3a33b84f682cc35cdaacd2"
+    },
+    "materials/models/all_scp_models/fbi/weapons/knives_shared.vmt": {
+      "bytes": 368,
+      "sha256": "2ee8f8f1c59e81515eae5faabf495c72b32b31658958b7e0248ab4116bf541ea"
+    },
+    "materials/models/all_scp_models/fbi/weapons/ns.vmt": {
+      "bytes": 236,
+      "sha256": "fd2207eee3a2f698ae7fda7fb615ea8b1cecddb2915da52ae52318a6be70b58a"
+    },
+    "materials/models/all_scp_models/fbi/weapons/null_exp.vtf": {
+      "bytes": 416,
+      "sha256": "4187f6483a071f7c7968c46363f28fab3a4a7f2e6256f22f2d2d341da877d87e"
+    },
+    "materials/models/all_scp_models/fbi/weapons/pt25_ddn.vtf": {
+      "bytes": 1398336,
+      "sha256": "114fc57c1e57b6b654b4c2a2081ddb73243cd9779aacb228e1c050c6cc0b5272"
+    },
+    "materials/models/all_scp_models/fbi/weapons/pt25_diff.vmt": {
+      "bytes": 317,
+      "sha256": "29a771abe8e9b78786ea14ac1ac84172becd70b192d43e886e2b1518094dd874"
+    },
+    "materials/models/all_scp_models/fbi/weapons/pt25_diff.vtf": {
+      "bytes": 1398336,
+      "sha256": "35778384cbb1c58d9a89a0e8dc905ab2edd9e5481e9eed8867b076fdaf8ea769"
+    },
+    "materials/models/all_scp_models/fbi/weapons/pt25_spec.vtf": {
+      "bytes": 1398336,
+      "sha256": "4be143d722056c22f86fd166b9179e2094e863df499255f2f29302e233f353b5"
+    },
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.dx90.vtx": {
+      "bytes": 193299,
+      "sha256": "cc67aeeff7e2953a47102e57a6610fb18e3e3fdc63ef9f4f9e81edbc688a70a6"
+    },
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl": {
+      "bytes": 144388,
+      "sha256": "0ea6aa1206b259d1071a84cfd5c59c12f6454491fd0f02ef83b3bc0c09cbe9aa"
+    },
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.vvd": {
+      "bytes": 778944,
+      "sha256": "e4aba476162f2fca21974c78aa271f17dfd1a2bbf8fcc3cfc1758b40699fee3b"
+    },
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.dx90.vtx": {
+      "bytes": 18915,
+      "sha256": "073a98439a9c84a04b0480c319c656aa5b1cce2913739b84872fbc69a54172c6"
+    },
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl": {
+      "bytes": 1864,
+      "sha256": "dafb49171aafb981cdc9dc265845a2dc9e7c1d0033ca933cd085989f9ff64335"
+    },
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.phy": {
+      "bytes": 951,
+      "sha256": "3cb25d8af95d805e00328e03a1a1ad5723904221b9296bdf371b7806dd24c44c"
+    },
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.vvd": {
+      "bytes": 65344,
+      "sha256": "3217dff063b98fc328bbbd29a490fdbcdd21c7595ab2e022fa0412ec76f48c7c"
+    }
+  },
+  "material_chain": {
+    "weapon": "weapon_fbi_knife（服务端缓存 Lua：SWEP.ViewModel = models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl）",
+    "job": "role.UIU_Clocker（中文/繁体语言表：特异事故处 渗透者；武器表含 weapon_fbi_knife）",
+    "v_mdl": "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl -> karam",
+    "w_mdl": "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl -> karam",
+    "vmt": "materials/models/all_scp_models/fbi/weapons/karam.vmt",
+    "vmt_text": "//\r\npatch\r\n{\r\ninclude \"materials\\models\\all_scp_models\\fbi\\weapons/knives_shared.vmt\"\r\ninsert\r\n{\r\n$basetexture \"models\\all_scp_models\\fbi\\weapons/karam\"\r\n$bumpmap \"models\\all_scp_models\\fbi\\weapons/karam_am_normal\"\r\n$phongexponenttexture \"models\\all_scp_models\\fbi\\weapons/karam_exponent\"\r\n}\r\n}\r\n",
+    "shared_vmt": "materials/models/all_scp_models/fbi/weapons/knives_shared.vmt",
+    "shared_vmt_text": "//\n\"VertexLitGeneric\"\n{\n$bumpmap \"models\\all_scp_models\\fbi\\weapons/karam_am_normal\"\n$phong 1\n$phongexponenttexture \"models\\all_scp_models\\fbi\\weapons/null_exp\"\n$phongalbedotint 1\n$phongboost 2\n$phongalbedoboost 40\n$phongfresnelranges \"[.8 .8 1]\"\n$envmap \"env_cubemap\"\n$envmapfresnel 1\n$envmaptint \"[.1 .1 .1]\"\n$normalmapalphaenvmapmask 1\n$phongdisablehalflambert 1\n}\n",
+    "basetexture": "models/all_scp_models/fbi/weapons/karam -> materials/models/all_scp_models/fbi/weapons/karam.vtf"
+  },
+  "correction_note": "早先误把该皮肤做到暗面（role.UIU_Control_Darkside）的 CK-101 / models/weapons/v_knife_karambit.mdl / knife_karambit.vtf 上；渗透者使用独立的 FBI 匕首模型与 karam 材质，本包改到正确目标。",
+  "local_evidence": [
+    "3432036871/gmpublisher.gma（[RXSEND Content] Breach Characters）包含 v_knife_fbi/w_knife_fbi 模型与 materials/models/all_scp_models/fbi/weapons/karam.{vmt,vtf}。",
+    "服务端缓存 Lua（garrysmod/cache/lua）中 weapon_fbi_knife 的 SWEP 定义指向 v_knife_fbi.mdl / w_knife_fbi.mdl；role.UIU_Clocker 的武器表包含 weapon_fbi_knife。",
+    "role.UIU_Control_Darkside（UIU收容小组 暗面）使用 weapon_ck_101 -> models/weapons/v_knife_karambit.mdl；本机已装的「暗面印花集爪子刀」覆盖的是 knife_karambit.vtf，与渗透者无关。"
+  ]
+}

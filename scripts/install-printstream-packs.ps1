@@ -1,10 +1,10 @@
 ﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
-    RXSend / MIO 枪械印花集美化包 Windows 一键安装、冲突检测与卸载脚本。
+    RXSend / MIO 印花集美化包（4 枪械 + 1 近战）Windows 一键安装、冲突检测与卸载脚本。
 .DESCRIPTION
     自动定位 Steam 下的 GarrysMod\garrysmod\addons 目录，支持从 GitHub Releases 下载或读取本地
-    ZIP / GMA / 四枪合集包，自动核对 SHA-256、同时扫描目录与 .gma 中的同路径旧涂装冲突，
+    ZIP / GMA / 五款合集包，自动核对 SHA-256、同时扫描目录与 .gma 中的同路径旧涂装冲突，
     并按正确层级安装（切换 ZIP/GMA 格式时自动清理另一种格式的本合集旧文件）。
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1
@@ -14,6 +14,8 @@
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs deagle,famas
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs ak27
+.EXAMPLE
+    powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs knife
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs all -Format gma
 .EXAMPLE
@@ -164,6 +166,23 @@ $Catalog = @(
             "materials/bo7/kite/psg/kite_p_l_rgb.vtf",
             "materials/bo7/kite/sto/kite_s_d.vmt",
             "materials/bo7/kite/sto/kite_s_d_rgb.vtf"
+        )
+    },
+    [PSCustomObject]@{
+        Id            = "knife"
+        Aliases       = @("knife", "uiu-knife", "fbi-knife")
+        Weapon        = "UIU 渗透者爪子刀"
+        Edition       = "印花集"
+        Zip           = "fbi-knife-printstream.zip"
+        Gma           = "fbi-knife-printstream.gma"
+        AddonFolder   = "UIU渗透者爪子刀 印花集"
+        ExpectedFiles = @(
+            "materials/models/all_scp_models/fbi/weapons/karam.vmt",
+            "materials/models/all_scp_models/fbi/weapons/karam.vtf"
+        )
+        OverrideFiles = @(
+            "materials/models/all_scp_models/fbi/weapons/karam.vmt",
+            "materials/models/all_scp_models/fbi/weapons/karam.vtf"
         )
     }
 )
@@ -392,7 +411,7 @@ function Resolve-SelectedPacks([string[]]$RawPacks, [bool]$IsUninstallMode) {
         }
         $match = $Catalog | Where-Object { $_.Aliases -contains $norm } | Select-Object -First 1
         if ($null -eq $match) {
-            throw "未知的枪型标识：$t（可选：deagle, sq300, famas, ak27, all）"
+            throw "未知的涂装标识：$t（可选：deagle, sq300, famas, ak27, knife, all）"
         }
         if ($seenIds.Add($match.Id)) { $selected += $match }
     }
@@ -679,7 +698,7 @@ try {
 
     Write-Host ""
     Write-Host "============================================================" -ForegroundColor Green
-    Write-Host "  全部所选印花集涂装安装完成！请重新启动 Garry's Mod 生效。" -ForegroundColor Green
+    Write-Host "  全部所选涂装安装完成！请重新启动 Garry's Mod 生效。" -ForegroundColor Green
     Write-Host "============================================================" -ForegroundColor Green
 } finally {
     if (Test-Path -LiteralPath $TempDir) {

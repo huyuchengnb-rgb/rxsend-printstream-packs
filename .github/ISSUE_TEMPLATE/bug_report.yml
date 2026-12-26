@@ -17,7 +17,8 @@ body:
         - SQ300 · 花纹版 (sq300-printstream)
         - 法玛斯 · 细节版 (famas-printstream)
         - AK-27 · CS2 印花集版 (ak27-printstream)
-        - 四枪合集 / 安装或校验脚本问题
+        - UIU 渗透者爪子刀 · 印花集 (fbi-knife-printstream)
+        - 五款合集 / 安装或校验脚本问题
     validations:
       required: true
 
@@ -26,7 +27,7 @@ body:
     attributes:
       label: 安装格式
       options:
-        - ZIP 目录版（单枪 ZIP 或四枪合集解压）
+        - ZIP 目录版（单包 ZIP 或合集解压）
         - GMA 单文件版（.gma 直接放入 addons）
         - 使用仓库 scripts/install-printstream-packs.ps1 脚本安装
         - 其他 / 不确定
@@ -37,8 +38,8 @@ body:
     id: release_version
     attributes:
       label: 发布版本
-      placeholder: 例如 v1.2.0
-      value: v1.2.0
+      placeholder: 例如 v1.3.0
+      value: v1.3.0
     validations:
       required: true
 

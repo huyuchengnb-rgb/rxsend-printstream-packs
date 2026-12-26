@@ -1,0 +1,111 @@
+{
+  "screenshots": {
+    "handheld": 3148250,
+    "world-face-b": 155938,
+    "world-face-a": 154816,
+    "world-oblique": 149252
+  },
+  "single_player": true,
+  "handheld": {
+    "materials": [
+      "models/all_scp_models/fbi/weapons/karam"
+    ],
+    "sequence": "draw",
+    "model": "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl"
+  },
+  "materials": {
+    "models/all_scp_models/fbi/weapons/karam": {
+      "error": false,
+      "$bumpmap": "models/all_scp_models/fbi/weapons/karam_am_normal",
+      "textures": {
+        "$bumpmap": {
+          "error": false,
+          "width": 512,
+          "name": "models/all_scp_models/fbi/weapons/karam_am_normal",
+          "height": 512
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 1024,
+          "name": "models/all_scp_models/fbi/weapons/karam",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 256,
+          "name": "models/all_scp_models/fbi/weapons/karam_exponent",
+          "height": 256
+        }
+      },
+      "shader": "VertexLitGeneric",
+      "$basetexture": "models/all_scp_models/fbi/weapons/karam",
+      "$phongexponenttexture": "models/all_scp_models/fbi/weapons/karam_exponent"
+    }
+  },
+  "dx_level": 95,
+  "models": {
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl": {
+      "materials": [
+        "models/all_scp_models/fbi/weapons/karam"
+      ],
+      "valid": true,
+      "sequences": 13
+    },
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl": {
+      "materials": [
+        "models/all_scp_models/fbi/weapons/karam"
+      ],
+      "valid": true,
+      "sequences": 1
+    }
+  },
+  "dropped": {
+    "valid": true,
+    "model": "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl"
+  },
+  "debug": {
+    "world-face-b": {
+      "mins": "-5.576247 -6.751000 -13.822000",
+      "maxs": "10.910000 11.309717 9.008000",
+      "target": "2.666877 2.279359 -2.407000"
+    },
+    "world-face-a": {
+      "mins": "-5.576247 -6.751000 -13.822000",
+      "maxs": "10.910000 11.309717 9.008000",
+      "target": "2.666877 2.279359 -2.407000"
+    },
+    "world-oblique": {
+      "mins": "-5.576247 -6.751000 -13.822000",
+      "maxs": "10.910000 11.309717 9.008000",
+      "target": "2.666877 2.279359 -2.407000"
+    }
+  },
+  "complete": true,
+  "files": {
+    "materials/models/all_scp_models/fbi/weapons/karam_exponent.vtf": "0bc5cee5c243d754749ec54ffe181e0316799c5dca3a33b84f682cc35cdaacd2",
+    "materials/models/all_scp_models/fbi/weapons/karam_am_normal.vtf": "0826334ebab2470d2412b89e174eec60a647604a4c1232cbf8819b7eca8b5f18",
+    "materials/models/all_scp_models/fbi/weapons/karam.vtf": "bb620d279b03f568e4ac3392517d49505091309f7351fb10d783811c1465da6d",
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.dx90.vtx": "073a98439a9c84a04b0480c319c656aa5b1cce2913739b84872fbc69a54172c6",
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.vvd": "3217dff063b98fc328bbbd29a490fdbcdd21c7595ab2e022fa0412ec76f48c7c",
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl": "0ea6aa1206b259d1071a84cfd5c59c12f6454491fd0f02ef83b3bc0c09cbe9aa",
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.phy": "3cb25d8af95d805e00328e03a1a1ad5723904221b9296bdf371b7806dd24c44c",
+    "materials/models/all_scp_models/fbi/weapons/knives_shared.vmt": "2ee8f8f1c59e81515eae5faabf495c72b32b31658958b7e0248ab4116bf541ea",
+    "materials/models/all_scp_models/fbi/weapons/null_exp.vtf": "4187f6483a071f7c7968c46363f28fab3a4a7f2e6256f22f2d2d341da877d87e",
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.vvd": "e4aba476162f2fca21974c78aa271f17dfd1a2bbf8fcc3cfc1758b40699fee3b",
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.dx90.vtx": "cc67aeeff7e2953a47102e57a6610fb18e3e3fdc63ef9f4f9e81edbc688a70a6",
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl": "dafb49171aafb981cdc9dc265845a2dc9e7c1d0033ca933cd085989f9ff64335",
+    "materials/models/all_scp_models/fbi/weapons/karam.vmt": "b05e6c4aed98aaa1c324337e7d9dd402ce98ab130ff0130a881d27f5ce1634f4"
+  },
+  "map": "gm_construct",
+  "checks": {
+    "loaded_vtf_matches_release": true,
+    "loaded_vmt_matches_release": true,
+    "original_dependencies_match_gma": true,
+    "material_ok": true,
+    "vmt_override_loaded": true,
+    "bumpmap_ok": true,
+    "models_ok": true,
+    "dropped_world_model_is_fbi_knife": true,
+    "handheld_view_model_is_fbi_knife": true
+  }
+}

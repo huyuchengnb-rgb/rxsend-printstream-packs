@@ -1,0 +1,180 @@
+{
+  "built_at": "2026-12-26T16:13:19+08:00",
+  "addon": "UIU渗透者爪子刀 印花集",
+  "target": {
+    "weapon": "weapon_fbi_knife",
+    "job": "UIU_Clocker（特异事故处 渗透者）",
+    "view_model": "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl",
+    "world_model": "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl",
+    "material": "karam"
+  },
+  "tools": {
+    "python": "3.13.7",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0",
+    "renderer": "source/render.py (Lambert + self-illum approximation)"
+  },
+  "source_entries": {
+    "materials/models/all_scp_models/fbi/weapons/karam.vmt": {
+      "bytes": 296,
+      "sha256": "9a414cb307dcc4b2ed11b3ec777bbbaf61a726eaab3b053a3f6e246a98676bd4"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vtf": {
+      "bytes": 699296,
+      "sha256": "5c24471ad618a49a293aeb1022fcc7dab67de8d56706f33145fed33f66642cd5"
+    },
+    "materials/models/all_scp_models/fbi/weapons/knives_shared.vmt": {
+      "bytes": 368,
+      "sha256": "2ee8f8f1c59e81515eae5faabf495c72b32b31658958b7e0248ab4116bf541ea"
+    },
+    "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl": {
+      "bytes": 144388,
+      "sha256": "0ea6aa1206b259d1071a84cfd5c59c12f6454491fd0f02ef83b3bc0c09cbe9aa"
+    },
+    "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl": {
+      "bytes": 1864,
+      "sha256": "dafb49171aafb981cdc9dc265845a2dc9e7c1d0033ca933cd085989f9ff64335"
+    }
+  },
+  "model": {
+    "view_model": "models/cultist/humans/fbi/weapons/knife/v_knife_fbi.mdl",
+    "world_model": "models/cultist/humans/fbi/weapons/knife/w_knife_fbi.mdl",
+    "materials": [
+      "karam"
+    ],
+    "view_triangles": 13938,
+    "world_triangles": 1599,
+    "connected_components": 109,
+    "pca_center": [
+      0.27461788058280945,
+      -0.09312697499990463,
+      -0.1254449039697647
+    ],
+    "pca_axes": [
+      [
+        -0.001981297042220831,
+        0.3988938629627228,
+        -0.9169949889183044
+      ],
+      [
+        -0.003938054665923119,
+        -0.9169927835464478,
+        -0.3988843858242035
+      ],
+      [
+        -0.9999902844429016,
+        0.002820868045091629,
+        0.0033877009991556406
+      ]
+    ],
+    "raster_coverage": {
+      "pixels_2048": 2687240,
+      "texels_1024": 681889
+    },
+    "uv_overlap_pixels_2048": 246151,
+    "uv_overlap_other_component_pixels_2048": 245915,
+    "component_layout": {
+      "0": "handle body (both faces)",
+      "1": "finger ring",
+      "2": "blade (both faces)",
+      "3/4": "lower grip strip inlay (+w/-w)",
+      "5/6": "triangular guard inlay (+w/-w)",
+      "7+": "grip ribs, teeth, fixings (graphite)"
+    }
+  },
+  "texture": {
+    "path": "materials/models/all_scp_models/fbi/weapons/karam.vtf",
+    "bytes": 5592636,
+    "sha256": "bb620d279b03f568e4ac3392517d49505091309f7351fb10d783811c1465da6d",
+    "width": 1024,
+    "height": 1024,
+    "format_id": 0,
+    "format": "RGBA8888",
+    "version": [
+      7,
+      4
+    ],
+    "header_size": 104,
+    "mips": 11,
+    "mip_storage_order": "smallest-to-largest (top mip last)",
+    "mip_payload_bytes": [
+      {
+        "level": 10,
+        "bytes": 4
+      },
+      {
+        "level": 9,
+        "bytes": 16
+      },
+      {
+        "level": 8,
+        "bytes": 64
+      },
+      {
+        "level": 7,
+        "bytes": 256
+      },
+      {
+        "level": 6,
+        "bytes": 1024
+      },
+      {
+        "level": 5,
+        "bytes": 4096
+      },
+      {
+        "level": 4,
+        "bytes": 16384
+      },
+      {
+        "level": 3,
+        "bytes": 65536
+      },
+      {
+        "level": 2,
+        "bytes": 262144
+      },
+      {
+        "level": 1,
+        "bytes": 1048576
+      },
+      {
+        "level": 0,
+        "bytes": 4194304
+      }
+    ],
+    "flags": "0x0",
+    "lowres_thumbnail_preserved": true,
+    "header_matches_original_except_format": true,
+    "self_illum_alpha": {
+      "min": 0,
+      "max": 118
+    },
+    "changed_rgb_texels_1024": 1048496
+  },
+  "vmt": {
+    "path": "materials/models/all_scp_models/fbi/weapons/karam.vmt",
+    "bytes": 310,
+    "sha256": "b05e6c4aed98aaa1c324337e7d9dd402ce98ab130ff0130a881d27f5ce1634f4",
+    "original": {
+      "bytes": 296,
+      "sha256": "9a414cb307dcc4b2ed11b3ec777bbbaf61a726eaab3b053a3f6e246a98676bd4"
+    },
+    "change": "insert $selfillum 1 (alpha channel = self-illumination mask); all other lines unchanged",
+    "text": "//\r\npatch\r\n{\r\ninclude \"materials\\models\\all_scp_models\\fbi\\weapons/knives_shared.vmt\"\r\ninsert\r\n{\r\n$basetexture \"models\\all_scp_models\\fbi\\weapons/karam\"\r\n$bumpmap \"models\\all_scp_models\\fbi\\weapons/karam_am_normal\"\r\n$phongexponenttexture \"models\\all_scp_models\\fbi\\weapons/karam_exponent\"\r\n$selfillum 1\r\n}\r\n}\r\n"
+  },
+  "addon_files": {
+    "addon.json": {
+      "bytes": 124,
+      "sha256": "67233767e16b0ad65b9624c77751f46e806a4987d35311515fec4b7580cba0bc"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vmt": {
+      "bytes": 310,
+      "sha256": "b05e6c4aed98aaa1c324337e7d9dd402ce98ab130ff0130a881d27f5ce1634f4"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vtf": {
+      "bytes": 5592636,
+      "sha256": "bb620d279b03f568e4ac3392517d49505091309f7351fb10d783811c1465da6d"
+    }
+  }
+}

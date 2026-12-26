@@ -14,6 +14,7 @@
 | **SQ300** | 花纹版 | 印花集设计语言参考 JTPNZ 的 *M4A1-S \| PRINTSTREAM*；底色处理基于原 RX 武器纹理 | [Steam Workshop #2111422399](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) | 按 SQ300 原模型 UV 独立绘制冷白/石墨黑双色及几何印花，覆盖上下机匣、弹匣、消音器与机械瞄具（保留原瞄准点），配套独立珠光贴图（`models/rx_sq300_printstream/`） |
 | **法玛斯** | 细节版 | 印花集设计语言参考 JTPNZ 的 *M4A1-S \| PRINTSTREAM*；底色处理基于原 RX 武器纹理 | [Steam Workshop #2111422399](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) | 按法玛斯原模型 UV 绘制提把、护木、枪托、握把、弹匣与顶部印花细节，调整塑料/金属双材质参数并配套独立珠光贴图（`models/rx_famas_printstream/`） |
 | **AK-27** | CS2 印花集版 | 印花集设计语言参考 JTPNZ 的 *M4A1-S / Desert Eagle \| PRINTSTREAM*；图案与底色按模型 UV 原创绘制，无第三方贴图供体截取 | [Steam Workshop #2111422399](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) | 按 BO7 Kite 模型与默认四配件 UV 绘制珍珠白/碳黑双色与几何条码/镭射印花，配套独立珠光高光查找图（`models/rx_kite_printstream/`），贴图输出原生分辨率 |
+| **UIU 渗透者爪子刀** | 印花集 | 印花集设计语言参考 JTPNZ 的 *M4A1-S / Desert Eagle \| PRINTSTREAM*；全部爱心、XX、准星括号、条码、菱形与全息圆片等矢量图样均按刀身 UV 原创绘制 | [Steam Workshop #2111422399](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) | 珠光白全符号图形 + 哑光黑嵌板白印 + 指环刻度盘与全息弧；利用 VTF alpha 配合 `$selfillum 1` 控制全息件自发光，双面镜像一致 |
 
 ---
 
@@ -22,7 +23,7 @@
 本合集仅包含适配后的客户端材质文件（`.vtf` / `.vmt`），不包含原版武器模型、动画、音效或共享贴图；运行时需通过 Steam 创意工坊挂载以下原版资源（正常进入 RXSend / MIO 服务器通常已自动订阅）：
 
 - **RX Breach Weapons**（工坊上传者：随波逐流）— 原武器模型、动画、UV 与基础材质：[Steam Workshop #3432043114](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)
-- **RX Breach Characters** — SQ300 机械瞄具继续引用的共享高光与光照贴图：[Steam Workshop #3432036871](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)
+- **RX Breach Characters** — SQ300 机械瞄具继续引用的共享高光与光照贴图，以及 **UIU 渗透者爪子刀** 的模型与 `karam` / `knives_shared` 原材质依赖：[Steam Workshop #3432036871](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)
 - **Weapon Material Content（[RXSEND Content]Weapon Material Content）** — AK-27 的 BO7 Kite 模型与基础材质运行依赖（本包不复制模型文件，仅覆盖贴图材质）：[Steam Workshop #3400209684](https://steamcommunity.com/sharedfiles/filedetails/?id=3400209684)
 
 ---

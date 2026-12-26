@@ -5,6 +5,46 @@
 ---
 
 
+## [v1.3.0] - 2026-12-26
+
+### 新增 UIU 渗透者爪子刀 · 印花集（4 枪械 + 1 近战五款合集）
+
+本版本首次将近战涂装纳入合集：新增 **UIU 渗透者爪子刀 · 印花集**（`weapon_fbi_knife`，特异事故处渗透者 `role.UIU_Clocker` 初始近战武器，FBI 爪子刀模型 `v_knife_fbi.mdl` / `w_knife_fbi.mdl`），与原有 4 款枪械印花集组成 **五款涂装零路径冲突合集**。全部 11 个单包/合集归档随本 Release 一并发布，Latest 固定下载链接直接可用。
+
+### 发布资产与校验清单
+
+| 文件名 | 内容说明 | 格式 | 大小 | SHA-256 |
+| :--- | :--- | :--- | ---: | :--- |
+| `rxsend-printstream-collection.zip` | 五款合集（4 枪械 + 1 近战，含 5 个独立 addon 目录与安装说明） | ZIP 合集 | 7.67 MB | `2cc3fc33c8ffe966a28d17fb67ac60f9492957ced93ca23ec034e983c1323d9b` |
+| `desert-eagle-printstream.zip` | 沙漠之鹰 · 前段细节版 | ZIP 目录版 | 0.92 MB | `5a252a10553f66413dc591c99bdecca768eb9909b2ffdb4233738c8dbae7d020` |
+| `desert-eagle-printstream.gma` | 沙漠之鹰 · 前段细节版 | GMA 单文件 | 5.40 MB | `344b29dfcefc942c212ad84d6898273639430f8b29ddd9c91fda4bcc1a8323b1` |
+| `sq300-printstream.zip` | SQ300 · 花纹版 | ZIP 目录版 | 4.05 MB | `5c92af07b2be911e037088165686b1cee9c5b3bd33d86471fb4828a0a2ff7975` |
+| `sq300-printstream.gma` | SQ300 · 花纹版 | GMA 单文件 | 18.67 MB | `5251c4c24c22d407571ebe10ceb44fdff45e8c529888cb41f3fe6e6c5800a432` |
+| `famas-printstream.zip` | 法玛斯 · 细节版 | ZIP 目录版 | 0.99 MB | `1bee7f74a27bac8200ac5b876e2598b9cc94f9d20bfa7a242ff6b77d218a155c` |
+| `famas-printstream.gma` | 法玛斯 · 细节版 | GMA 单文件 | 5.34 MB | `acce928b2c1c3f6fd4126a918871abdd6581ef007e46c89b5263279868d81009` |
+| `ak27-printstream.zip` | AK-27 · CS2 印花集版 | ZIP 目录版 | 1.08 MB | `a6e39a6537153239f8e6f97f8a3f04b7bd102de26979274cb7176e7c5e84494e` |
+| `ak27-printstream.gma` | AK-27 · CS2 印花集版 | GMA 单文件 | 7.34 MB | `5943cc352738116db7f73bf9eb07afc5ffc136d4c14686aa5e5df205bf5f8eb3` |
+| `fbi-knife-printstream.zip` | UIU 渗透者爪子刀 · 印花集 | ZIP 目录版 | 0.62 MB | `df011a60e3e7bdda0eefed42f772a086e25ec61b88f91444d94cd00ad8a5d697` |
+| `fbi-knife-printstream.gma` | UIU 渗透者爪子刀 · 印花集 | GMA 单文件 | 5.33 MB | `a69021e40f319b349bba8819f7440dea29c26d7ee90c75b894a3fe6b4afeea51` |
+
+另有 [`SHA256SUMS.txt`](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/SHA256SUMS.txt) 收录上述全部 11 个归档的校验值。
+
+### 爪子刀单包亮点
+
+- **涂装设计**（2 个材质文件）：珠光白刀身配平涂石墨黑符号（带框大 `XX`、斜切爱心、准星角括号、条码、菱形阵列、斜线排与像素块，全刀无文字），配蓝紫粉桃全息圆片/彩条与哑光黑嵌板白色印标；指环做成 24 刻度盘样式并带全息渐变弧段。
+- **材质实现**：仅覆盖 `materials/models/all_scp_models/fbi/weapons/karam.vtf`（1024×1024 RGBA8888，保留 VTF 7.4 头、原 16×16 缩略图与 11 级 mip）与 `karam.vmt`（原文件仅加 `$selfillum 1`，以贴图 alpha 控制全息件自发光遮罩），原法线、AO、phong 指数贴图与模型保持原包不动。
+- **不冲突**：与 UIU 暗面（`weapon_ck_101`）的 `knife_karambit.vmt/.vtf` 路径完全不同，可与其他爪子刀美化同时启用；与四把枪械的材质路径也零重叠（合计 35 个独立材质文件）。
+- **运行依赖**：需挂载 [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)（`3432036871`）。适配渗透者 `role.UIU_Clocker`；因采用同路径材质覆盖，凡手持同一 `weapon_fbi_knife` 的单位都会显示此涂装。
+
+### 校验与测试范围
+
+- 全部 11 个归档通过 `scripts/verify-release.ps1`：SHA-256、ZIP/GMA 载荷一致、五款合集与单包载荷一致、35 个材质文件零路径冲突。
+- `scripts/install-printstream-packs.ps1` 已支持 `-Packs knife`（别名 `uiu-knife` / `fbi-knife`）并更新 `all`，已在临时目录完成「五款合集 ZIP 安装 → 刀切 GMA 自动清理旧目录 → 一键卸载」实测。
+- 爪子刀已在其独立 GMod 单人探针中完成材质哈希、`$basetexture` / `$bumpmap` / `$phongexponenttexture` 加载与手持/世界模型验证；RX / MIO 联机服实际挂载待实测。
+- 详情见 [`docs/uiu-knife-printstream/安装与改动.md`](docs/uiu-knife-printstream/安装与改动.md)。
+
+---
+
 ## [v1.2.0] - 2026-12-26
 
 ### AK-27 印花集正式随合集发行 + 原生分辨率瘦身版

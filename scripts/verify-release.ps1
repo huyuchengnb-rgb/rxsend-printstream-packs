@@ -3,9 +3,9 @@
 .SYNOPSIS
     校验 RXSend / MIO 枪械印花集美化包全部发布资产的完整性、载荷一致性与零冲突状态。
 .DESCRIPTION
-    核对本地目录中的 4 个单枪 ZIP、4 个单枪 GMA、1 个四枪合集 ZIP 与 SHA256SUMS.txt，
+    核对本地目录中的 5 个单包 ZIP、5 个单包 GMA、1 个五款合集 ZIP 与 SHA256SUMS.txt，
     检查归档与 GMAD v3 文件头完整性、addon.json、全部预期材质文件、ZIP/GMA/合集三端材质载荷一致性，
-    以及跨枪型零路径冲突。
+    以及跨武器零路径冲突。
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\verify-release.ps1 -Dir "D:\Downloads\printstream-v1.0.0"
 #>
@@ -90,6 +90,16 @@ $ExpectedPacks = @(
             "materials/bo7/kite/sto/kite_s_d.vmt",
             "materials/bo7/kite/sto/kite_s_d_rgb.vtf",
             "materials/models/rx_kite_printstream/pearl_spread.vtf"
+        )
+    },
+    @{
+        Label         = "UIU 渗透者爪子刀 · 印花集"
+        Zip           = "fbi-knife-printstream.zip"
+        Gma           = "fbi-knife-printstream.gma"
+        AddonFolder   = "UIU渗透者爪子刀 印花集"
+        ExpectedFiles = @(
+            "materials/models/all_scp_models/fbi/weapons/karam.vmt",
+            "materials/models/all_scp_models/fbi/weapons/karam.vtf"
         )
     }
 )
@@ -315,12 +325,12 @@ foreach ($pack in $ExpectedPacks) {
     }
 }
 
-# 3. 检查四枪合集 ZIP
+# 3. 检查五款合集 ZIP
 Write-Host ""
-Write-Host "=== 检查四枪合集 ($CollectionZip) ===" -ForegroundColor White
+Write-Host "=== 检查五款合集 ($CollectionZip) ===" -ForegroundColor White
 $collPath = Join-Path $ResolvedDir $CollectionZip
 if (-not (Test-Path -LiteralPath $collPath)) {
-    Write-Host "  [FAIL] 缺少四枪合集：$collPath" -ForegroundColor Red
+    Write-Host "  [FAIL] 缺少五款合集：$collPath" -ForegroundColor Red
     $HasError = $true
 } else {
     if (-not (Verify-FileHash -FileName $CollectionZip -FullPath $collPath)) {
@@ -361,7 +371,7 @@ if (-not (Test-Path -LiteralPath $collPath)) {
         $collMB = [Math]::Round((Get-Item -LiteralPath $collPath).Length / 1MB, 2)
         Write-Host "  [OK]   合集结构完整 | 包含 $($ExpectedPacks.Count) 个独立 addon 目录 | 大小：$collMB MB" -ForegroundColor Green
     } catch {
-        Write-Host "  [FAIL] 读取四枪合集失败：$($_.Exception.Message)" -ForegroundColor Red
+        Write-Host "  [FAIL] 读取五款合集失败：$($_.Exception.Message)" -ForegroundColor Red
         $HasError = $true
     } finally {
         if ($null -ne $zip) { $zip.Dispose() }
@@ -378,7 +388,7 @@ if ($conflicts.Count -gt 0) {
     }
     $HasError = $true
 } else {
-    Write-Host "  [OK]   四款涂装零路径冲突（共检查 $($PathOwners.Count) 个独立材质文件）" -ForegroundColor Green
+    Write-Host "  [OK]   五款涂装零路径冲突（共检查 $($PathOwners.Count) 个独立材质文件）" -ForegroundColor Green
 }
 
 Write-Host ""
@@ -387,5 +397,5 @@ if ($HasError) {
     exit 1
 }
 
-Write-Host "全部 9 个发布包（4 ZIP + 4 GMA + 1 合集）校验通过！" -ForegroundColor Green
+Write-Host "全部 11 个发布包（5 ZIP + 5 GMA + 1 合集）校验通过！" -ForegroundColor Green
 exit 0

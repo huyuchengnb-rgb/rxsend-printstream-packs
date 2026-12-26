@@ -1,0 +1,104 @@
+{
+  "addon": "UIU渗透者爪子刀 印花集",
+  "vtf": {
+    "bytes": 5592636,
+    "sha256": "bb620d279b03f568e4ac3392517d49505091309f7351fb10d783811c1465da6d"
+  },
+  "vmt": {
+    "bytes": 310,
+    "sha256": "b05e6c4aed98aaa1c324337e7d9dd402ce98ab130ff0130a881d27f5ce1634f4"
+  },
+  "vtf_version": [
+    7,
+    4
+  ],
+  "header_matches_original_except_format": true,
+  "lowres_thumbnail_preserved": true,
+  "layout": {
+    "width": 1024,
+    "height": 1024,
+    "format_id": 0,
+    "mips": 11,
+    "flags": "0x0",
+    "header_size": 104,
+    "lowres": {
+      "format": 13,
+      "width": 16,
+      "height": 16
+    },
+    "same_dimensions_mips_flags_thumbnail_as_original": true
+  },
+  "mip_storage_order": "smallest-to-largest (top mip last)",
+  "mip_payload_bytes": [
+    {
+      "level": 10,
+      "bytes": 4
+    },
+    {
+      "level": 9,
+      "bytes": 16
+    },
+    {
+      "level": 8,
+      "bytes": 64
+    },
+    {
+      "level": 7,
+      "bytes": 256
+    },
+    {
+      "level": 6,
+      "bytes": 1024
+    },
+    {
+      "level": 5,
+      "bytes": 4096
+    },
+    {
+      "level": 4,
+      "bytes": 16384
+    },
+    {
+      "level": 3,
+      "bytes": 65536
+    },
+    {
+      "level": 2,
+      "bytes": 262144
+    },
+    {
+      "level": 1,
+      "bytes": 1048576
+    },
+    {
+      "level": 0,
+      "bytes": 4194304
+    }
+  ],
+  "mip_shapes_ok": true,
+  "decoded_top_matches_master_png": true,
+  "master_png": {
+    "bytes": 487338,
+    "sha256": "f8537938e2340546af397dbe51c3d54985806dec067f1319372355ad3e8eeb48"
+  },
+  "alpha_range": [
+    0,
+    118
+  ],
+  "vmt_equals_original_plus_selfillum": true,
+  "addon_files": {
+    "addon.json": {
+      "bytes": 124,
+      "sha256": "67233767e16b0ad65b9624c77751f46e806a4987d35311515fec4b7580cba0bc"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vmt": {
+      "bytes": 310,
+      "sha256": "b05e6c4aed98aaa1c324337e7d9dd402ce98ab130ff0130a881d27f5ce1634f4"
+    },
+    "materials/models/all_scp_models/fbi/weapons/karam.vtf": {
+      "bytes": 5592636,
+      "sha256": "bb620d279b03f568e4ac3392517d49505091309f7351fb10d783811c1465da6d"
+    }
+  },
+  "installed_conflicts": []
+}
