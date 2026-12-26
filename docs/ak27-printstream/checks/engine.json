@@ -1,0 +1,437 @@
+{
+  "screenshots": {
+    "world-sideA": 284097,
+    "vm-sideA": 225719,
+    "vm-top": 160261,
+    "vm-iso": 317305,
+    "reload": 3090273,
+    "world-iso": 313615,
+    "world-top": 138503,
+    "handheld": 3096206,
+    "vm-sideB": 233293,
+    "world-sideB": 286154
+  },
+  "single_player": true,
+  "handheld": {
+    "sequence": "idle",
+    "model": "models/dqr/bo7/kite/v_kite.mdl"
+  },
+  "materials": {
+    "bo7/kite/bar/kite_b_d_hg": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 64,
+          "name": "models/rx_kite_printstream/pearl_spread",
+          "height": 64
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/bar/kite_b_d_hg_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/bar/kite_b_d_hg_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        }
+      }
+    },
+    "bo7/kite/bar/kite_b_muz": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/bar/kite_b_muz_n",
+          "height": 512
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/bar/kite_b_muz_rgb",
+          "height": 512
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/bar/kite_b_muz_e",
+          "height": 512
+        }
+      }
+    },
+    "bo7/kite/sto/kite_s_d": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 64,
+          "name": "models/rx_kite_printstream/pearl_spread",
+          "height": 64
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/sto/kite_s_d_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/sto/kite_s_d_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        }
+      }
+    },
+    "bo7/kite/mag/kite_m_d": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 64,
+          "name": "models/rx_kite_printstream/pearl_spread",
+          "height": 64
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/mag/kite_m_d_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/mag/kite_m_d_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        }
+      }
+    },
+    "bo7/kite/psg/kite_p_l": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 64,
+          "name": "models/rx_kite_printstream/pearl_spread",
+          "height": 64
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/psg/kite_p_l_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/psg/kite_p_l_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        }
+      }
+    },
+    "bo7/kite/kite_rec_iro": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/kite_rec_iro_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/kite_rec_iro_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/kite_rec_iro_e",
+          "height": 1024
+        }
+      }
+    },
+    "bo7/kite/mag/762s": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/mag/762s_n",
+          "height": 512
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/mag/762s_rgb",
+          "height": 512
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/mag/762s_e",
+          "height": 512
+        }
+      }
+    },
+    "bo7/kite/kite_rec_1": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 64,
+          "name": "models/rx_kite_printstream/pearl_spread",
+          "height": 64
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/kite_rec_1_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/kite_rec_1_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        }
+      }
+    },
+    "bo7/kite/bar/kite_b_d": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/bar/kite_b_d_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/bar/kite_b_d_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 512,
+          "name": "bo7/kite/bar/kite_b_d_e",
+          "height": 1024
+        }
+      }
+    },
+    "bo7/kite/kite_rec_2": {
+      "error": false,
+      "shader": "VertexLitGeneric",
+      "textures": {
+        "$phongwarptexture": {
+          "error": false,
+          "width": 64,
+          "name": "models/rx_kite_printstream/pearl_spread",
+          "height": 64
+        },
+        "$bumpmap": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/kite_rec_2_n",
+          "height": 1024
+        },
+        "$basetexture": {
+          "error": false,
+          "width": 1024,
+          "name": "bo7/kite/kite_rec_2_rgb",
+          "height": 1024
+        },
+        "$phongexponenttexture": {
+          "error": false,
+          "width": 32,
+          "name": "error",
+          "height": 32
+        }
+      }
+    }
+  },
+  "dx_level": 95,
+  "models": {
+    "models/dqr/bo7/kite/kite_p_l.mdl": {
+      "valid": true,
+      "materials": [
+        "bo7/kite/psg/kite_p_l"
+      ]
+    },
+    "models/dqr/bo7/kite/kite_b_d.mdl": {
+      "valid": true,
+      "materials": [
+        "bo7/kite/bar/kite_b_d",
+        "bo7/kite/bar/kite_b_d_hg",
+        "bo7/kite/bar/kite_b_muz"
+      ]
+    },
+    "models/dqr/bo7/kite/kite_m_d.mdl": {
+      "valid": true,
+      "materials": [
+        "bo7/kite/mag/kite_m_d",
+        "bo7/kite/mag/762s",
+        "bo7/kite/mag/762s_dt"
+      ]
+    },
+    "models/dqr/bo7/kite/w_kite.mdl": {
+      "valid": true,
+      "materials": [
+        "bo7/kite/kite_rec_1",
+        "bo7/kite/cctv_1",
+        "bo7/kite/kite_rec_glass",
+        "bo7/kite/kite_rec_2",
+        "bo7/kite/kite_rec_cctv",
+        "bo7/kite/kite_rec_iro"
+      ]
+    },
+    "models/dqr/bo7/kite/v_kite.mdl": {
+      "valid": true,
+      "materials": [
+        "bo7/kite/kite_rec_1",
+        "bo7/kite/cctv_1",
+        "bo7/kite/kite_rec_glass",
+        "bo7/kite/kite_rec_2",
+        "bo7/kite/kite_rec_cctv",
+        "bo7/kite/kite_rec_iro",
+        "bo7/kite/mag/762s",
+        "bo7/kite/mag/762s_dt"
+      ]
+    },
+    "models/dqr/bo7/kite/kite_s_d.mdl": {
+      "valid": true,
+      "materials": [
+        "bo7/kite/sto/kite_s_d"
+      ]
+    }
+  },
+  "dropped": {
+    "valid": true,
+    "model": "models/dqr/bo7/kite/w_kite.mdl"
+  },
+  "complete": true,
+  "reload_seq": "reload",
+  "files": {
+    "materials/bo7/kite/kite_rec_1_n.vtf": "bdc54336a8e863ccec071ffd0db4c67b1db6259606eacd6f47639973a7ab043c",
+    "materials/bo7/kite/mag/762s.vmt": "de227ccb3b9e04c416e2c4d91663253b1ae80c6382c56514630491c691ded970",
+    "models/dqr/bo7/kite/kite_b_d.vvd": "3b0e828663a1bf967723cdb6c6fd8a1bb169a90aa510b0be2850e7e474927cf4",
+    "materials/bo7/kite/bar/kite_b_muz.vmt": "7d14890624469aa264f2fc83adfed010943e50f224cd7a2aa3c116c72f19c8de",
+    "materials/bo7/kite/mag/762s_rgb.vtf": "a94460a744ceb16f71cf3e271ad9bdf7a0c0cc8ab4329689e8fc92f17d9a9a6c",
+    "materials/bo7/kite/bar/kite_b_d_rgb.vtf": "6a42363e33d4a84c5772eedaa8754824ae627afc684663b09ec30f5ff94d4984",
+    "models/dqr/bo7/kite/v_kite.vvd": "09d3fd7d59d96ab4afd0d264cfcb21c918bbbee5ece87c1411a6c660d8bd13b8",
+    "materials/bo7/kite/bar/kite_b_d_hg.vmt": "e94ab424441889e40c870472609b5f61c3fdcf6a820abd1f62c3ce0576023d9e",
+    "models/dqr/bo7/kite/w_kite.phy": "50c79615d85213b4a5a12d8339e9523ab04cafa7e954b228053c7dcabe653432",
+    "materials/bo7/kite/kite_rec_1.vmt": "99b7c395f7a05a477abacb772a47092fa8315ae03f0d1fbed995f82a84892684",
+    "materials/bo7/kite/bar/kite_b_d_hg_n.vtf": "306a67164fd1e86a4c5e1e24893e4f3c1f47604d7b06093d68ad0059846b078f",
+    "materials/bo7/kite/psg/kite_p_l_rgb.vtf": "d065b862eb6f18fd5f76121b2bfe1ed4d7699565ae3220f58e0db7b72ee1a64b",
+    "materials/bo7/kite/psg/kite_p_l_n.vtf": "681f2a893b81662eeff67f91c0a8e9f270f4afaac4446cfa320d1cd9c85c60d2",
+    "materials/bo7/kite/psg/kite_p_l.vmt": "cb009a5061edba64f20ae3b4daa8cb6f9a8ef63a7f907266842d823b87ff40c2",
+    "models/dqr/bo7/kite/kite_m_d.mdl": "b1e2177573970a6d8e85f22eada5d200f8c28a02c1765541fbc1f189f9f869d1",
+    "materials/bo7/kite/bar/kite_b_d.vmt": "238263640880f248d230b3c1ccd72372fe27fe606764431c95a643d5aa53efe6",
+    "materials/bo7/kite/sto/kite_s_d_rgb.vtf": "db99e7278bb50c8c664513300bdcc075dec601af9494a5b031a159e9c6f1de01",
+    "materials/bo7/kite/kite_rec_iro_n.vtf": "3a41ed60e9050692c530e22ca4cc0a241e81c71d3f4d47cc65f5492ce3c94097",
+    "materials/bo7/kite/sto/kite_s_d.vmt": "9b51f2b4f7ea64f2d1a36d79bf9122e4139cdefb410332d9734609516fb1ce37",
+    "materials/bo7/kite/mag/kite_m_d_rgb.vtf": "fdb2b6ecd2b64edd625a9a32e0732c8728b972500a0cbd001ff956f8d3100c8f",
+    "materials/bo7/kite/sto/kite_s_d_n.vtf": "57b1cf48a0fe5fd25d30b5a537a5158347fc71a3fee60d20dc7bcd9b64cfea0a",
+    "materials/bo7/kite/mag/kite_m_d.vmt": "4f3f6ab31360d2af2e9327959cb03adf7b39a7afb1ba9115cd8ec3cf1c66884a",
+    "materials/bo7/kite/bar/kite_b_d_n.vtf": "1b90e1e349ce9cdaf427bac2c35726b4be82ce416a8f8ea0c03f455c542f884f",
+    "models/dqr/bo7/kite/w_kite.mdl": "40b35d0ebad214eb201ac09adc08c81aeacc9f2be327df7c664f2ffcc0c11830",
+    "models/dqr/bo7/kite/kite_b_d.mdl": "1a69df2e7d5dc8d1e056fd918880e8518677f3a26433a1bfe418011fcaca5293",
+    "materials/bo7/kite/bar/kite_b_muz_n.vtf": "706e7f1da06997fb9cd79737825d75ff43ad685bb116f0590ce914bb59194498",
+    "materials/bo7/kite/bar/kite_b_muz_rgb.vtf": "017320f3c5f4ecc341c6977f4f0435d54f37e8574fc7f0fc290149e95bd6d376",
+    "models/dqr/bo7/kite/kite_m_d.dx90.vtx": "d8dd8a3e33e6f66fd81d2e2d0f7b2157d76e52891b8dd6acdf9ee7defef7ab76",
+    "materials/bo7/kite/mag/762s_n.vtf": "2c33d5328f04930c8a7498ea0e2dea6aa72059c12a87e6e9aaca415f9666027e",
+    "models/dqr/bo7/kite/kite_p_l.mdl": "2f5bda99a8797bb01e90b43b86961653466e14daa78ee7eb3fd9042628d31b7d",
+    "models/dqr/bo7/kite/kite_s_d.dx90.vtx": "431f4cb9a1f4691f6deab977e409c7c8dd25e62a49898d384a06f11e0ae72b13",
+    "materials/bo7/kite/kite_rec_2_n.vtf": "5273ec766518ac752dd0a51276a29d6b6c8129f6c1c432cfb02764fae4def17a",
+    "models/dqr/bo7/kite/kite_s_d.mdl": "226a9f3d88bb86e1a99730ef98ee296f2634c0e290bf8923e0c67bf62f09a462",
+    "materials/models/rx_kite_printstream/pearl_spread.vtf": "b0a1c93a36e13e3c84c481507364454fea1a8aa85d25f816e999a0360e71a8ed",
+    "materials/bo7/kite/kite_rec_iro_rgb.vtf": "f47f40b73885fd22f3897c614e05a1420f0566dc61cf5cf38ed7e7960e59051f",
+    "models/dqr/bo7/kite/kite_b_d.dx90.vtx": "a0a056720b477c6332d82a28b6f66fcee9388e454c567b83bdee50eff452e7ed",
+    "materials/bo7/kite/kite_rec_1_rgb.vtf": "465e140d51d67422a5fc9bd724f7bcaec1fc24280355ff563ec81a2a68cbc900",
+    "models/dqr/bo7/kite/w_kite.vvd": "5a442e3e2af3a27b47b597657cbe195295346f56da92325e5b074310b76fedb5",
+    "models/dqr/bo7/kite/v_kite.mdl": "cbc89b2e72bb26967ac1383e73e974a9d520e71cc1d166c6f028c11e7d53ad30",
+    "models/dqr/bo7/kite/w_kite.dx90.vtx": "d06a446a2f3e6c31aebb61523c77b6fa3e8f5b60c535c1d4b1d6834a29423ca9",
+    "models/dqr/bo7/kite/kite_p_l.dx90.vtx": "4237d0e0fa88e22a0a2f7196a4080d36cd9a4b502dd72f6c1c5198145b6ece55",
+    "models/dqr/bo7/kite/kite_s_d.vvd": "3187be096199579de876849b494a30c4e583bd82e83c42db1b80078a0165f999",
+    "models/dqr/bo7/kite/kite_m_d.vvd": "c1c436ca46cbf61eb231ef734362b5d3751e6d5f79bc270d8f990a04ecc4b29e",
+    "materials/bo7/kite/kite_rec_2.vmt": "b23c88de6f2b2f8c903a5ad9fe92e7c4237c2ee472eab5df7f40805852e10faa",
+    "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf": "a6341f3f7387d725ef2d2da321c21b9619b195b4844150f50c2c26d2186633f2",
+    "materials/bo7/kite/kite_rec_2_rgb.vtf": "a5e834facf87dbfb4f54775c77d1c10d6183e867311a17beaaa4fb6a4e0ca516",
+    "models/dqr/bo7/kite/v_kite.dx90.vtx": "44f808746660ad7cca712777ab7a44adcdf83cfbdad183c8ece2a380f782109f",
+    "materials/bo7/kite/kite_rec_iro.vmt": "73272671321944390c5db6613143f57bd8efd366e155bf92fc56496da129b56a",
+    "materials/bo7/kite/mag/kite_m_d_n.vtf": "5ef195960e36e3d1545c070d9d11e3b46ca5c9f50186eb104c53700a8ecbe50c",
+    "models/dqr/bo7/kite/kite_p_l.vvd": "e7e9a7fe7d860e7a7cc1c330b6b6fe451c7ee212ea6a8903cfe872403e5be3f3"
+  },
+  "map": "gm_construct",
+  "hash_errors": [],
+  "mode": "candidate"
+}

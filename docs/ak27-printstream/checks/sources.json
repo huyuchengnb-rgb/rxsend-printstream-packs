@@ -1,0 +1,20 @@
+{
+  "checked_on": "2026-12-26",
+  "target_role": "role.Chaos_Raid_Specialist",
+  "target_role_label": "CI 突袭部队 战斗专家 (CI_RAIDFORCE)",
+  "weapon_class": "cw_kk_rx_ak27",
+  "weapon_display_name": "AK-27",
+  "view_model": "models/dqr/bo7/kite/v_kite.mdl",
+  "world_model": "models/dqr/bo7/kite/w_kite.mdl",
+  "default_merged_attachments": [
+    "models/dqr/bo7/kite/kite_m_d",
+    "models/dqr/bo7/kite/kite_s_d",
+    "models/dqr/bo7/kite/kite_b_d",
+    "models/dqr/bo7/kite/kite_p_l"
+  ],
+  "source_pack": {
+    "id": "3400209684",
+    "title": "[RXSEND Content]Weapon Material Content",
+    "path": "D:\\SteamLibrary\\steamapps\\workshop\\content\\4000\\3400209684\\gmpublisher.gma"
+  }
+}

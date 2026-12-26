@@ -2,16 +2,16 @@
 
 # RXSend / MIO 枪械印花集美化包
 
-**Garry's Mod RXSend / MIO 客户端枪械涂装合集 · 沙漠之鹰、SQ300、法玛斯**
+**Garry's Mod RXSend / MIO 客户端枪械涂装合集 · 沙漠之鹰、SQ300、法玛斯、AK-27**
 
 [![Release](https://img.shields.io/github/v/release/huyuchengnb-rgb/rxsend-printstream-packs?style=flat-square&label=Release)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/huyuchengnb-rgb/rxsend-printstream-packs/total?style=flat-square&label=Downloads)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases)
 [![Game](https://img.shields.io/badge/Garry's%20Mod-RXSend%20%2F%20MIO-2f81f7?style=flat-square)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest)
-[![Packs](https://img.shields.io/badge/3%20款印花集-零路径冲突%20%7C%20ZIP%20%2F%20GMA-2da44e?style=flat-square)](#-下载与包体总览)
+[![Packs](https://img.shields.io/badge/4%20款印花集-零路径冲突%20%7C%20ZIP%20%2F%20GMA-2da44e?style=flat-square)](#-下载与包体总览)
 
-<img src="preview/printstream-showcase.jpg" alt="RXSend / MIO 枪械印花集美化包合集预览：沙漠之鹰前段细节版、SQ300 花纹版、法玛斯细节版" width="900" />
+<img src="preview/printstream-showcase.jpg" alt="RXSend / MIO 枪械印花集美化包合集预览：沙漠之鹰前段细节版、SQ300 花纹版、法玛斯细节版、AK-27" width="900" />
 
-[下载三枪合集 (v1.0.0)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip) ·
+[下载四枪合集 (v1.1.0)](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip) ·
 [单枪下载](#-下载与包体总览) ·
 [游戏预览](#-游戏预览) ·
 [安装指南](#-安装指南) ·
@@ -24,11 +24,11 @@
 
 ## 简介
 
-本仓库收录面向 **Garry's Mod — RXSend / MIO** 的三款 **印花集（Printstream）** 客户端枪械美化包，覆盖 **沙漠之鹰**、**SQ300** 与 **法玛斯**：
+本仓库收录面向 **Garry's Mod — RXSend / MIO** 的四款 **印花集（Printstream）** 客户端枪械美化包，覆盖 **沙漠之鹰**、**SQ300**、**法玛斯** 与 **AK-27**（CI 突袭部队战斗专家制式武器 `cw_kk_rx_ak27`）：
 
 - **纯材质同路径覆盖**：仅替换客户端 `.vtf` / `.vmt` 贴图与材质定义，不修改武器模型、动画、换弹或数值，第一人称与世界模型同步生效。
-- **可单选也可全装**：三款涂装各自使用独立的覆盖路径与辅助珠光贴图，**20 个材质文件零路径冲突**，可任意组合安装。
-- **ZIP / GMA 双格式发行**：提供超轻量 **三枪合集 ZIP（5.96 MB）**、单枪 **ZIP 目录版** 与免解压 **GMA 单文件版**，按需选择。
+- **可单选也可全装**：四款涂装各自使用独立的覆盖路径与辅助珠光贴图，**33 个材质文件零路径冲突**，可任意组合安装。
+- **ZIP / GMA 双格式发行**：提供超轻量 **四枪合集 ZIP（7.04 MB）**、单枪 **ZIP 目录版** 与免解压 **GMA 单文件版**，按需选择。
 - **可校验、可一键安装**：全部发布包均附带 [`SHA256SUMS.txt`](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/SHA256SUMS.txt)，仓库内置 Windows 一键安装 / 冲突扫描（同时支持扫描目录与 `.gma`）/ 完整性校验脚本。
 
 ---
@@ -36,16 +36,17 @@
 ## 📦 下载与包体总览
 
 > [!TIP]
-> **想一次装齐三把枪？** 直接下载 [**三枪合集 `rxsend-printstream-collection.zip`**](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip)（压缩仅 **`5.96 MB`** / 解压 `29.41 MB`），内含全部 3 个独立 addon 文件夹与简明安装说明。
+> **想一次装齐四把枪？** 直接下载 [**四枪合集 `rxsend-printstream-collection.zip`**](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/rxsend-printstream-collection.zip)（压缩仅 **`7.04 MB`** / 解压 `36.76 MB`），内含全部 4 个独立 addon 文件夹与简明安装说明。
 
 | 枪型 | 发行版本 | ZIP 目录版（压缩 / 解压） | GMA 单文件版 | 覆盖材质目录 |
 | :--- | :--- | :--- | :--- | :--- |
 | **沙漠之鹰** | 前段细节版 | [desert-eagle-printstream.zip](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/desert-eagle-printstream.zip) (`0.92 MB` / `5.40 MB`) | [desert-eagle-printstream.gma](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/desert-eagle-printstream.gma) (`5.40 MB`) | `materials/models/weapons/deserteagle/` |
 | **SQ300** | 花纹版 | [sq300-printstream.zip](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/sq300-printstream.zip) (`4.05 MB` / `18.67 MB`) | [sq300-printstream.gma](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/sq300-printstream.gma) (`18.67 MB`) | `materials/models/weapons/sq300/` |
 | **法玛斯** | 细节版 | [famas-printstream.zip](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/famas-printstream.zip) (`0.99 MB` / `5.34 MB`) | [famas-printstream.gma](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/famas-printstream.gma) (`5.34 MB`) | `materials/models/weapons/famas/` |
+| **AK-27**（`cw_kk_rx_ak27`） | CS2 印花集版 | [ak27-printstream.zip](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/ak27-printstream.zip) (`1.08 MB` / `7.34 MB`) | [ak27-printstream.gma](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest/download/ak27-printstream.gma) (`7.34 MB`) | `materials/bo7/kite/` |
 
 **ZIP 目录版与 GMA 版如何选择？**
-- **ZIP 目录版（推荐）**：下载体积小约 80%（三枪合计 `5.96 MB` vs GMA `29.41 MB`），解压后放入 `addons/` 即可，方便随时查看或二次微调材质。
+- **ZIP 目录版（推荐）**：四枪单包合计 `7.04 MB`（合集 ZIP `7.04 MB`），解压后体积小，解压后放入 `addons/` 即可，方便随时查看或二次微调材质。
 - **GMA 单文件版**：无需解压，直接拖入 `addons/` 即可使用；内容与 ZIP 目录版的材质载荷完全一致。
 - **注意**：同一枪型**任选一种格式**，不要把同一把枪的目录版和 `.gma` 同时放进 `addons/`。
 
@@ -73,6 +74,15 @@
 
 ![法玛斯细节版，GMod 三视图](preview/famas-printstream.png)
 
+
+### AK-27 · CS2 印花集版（CI 突袭部队战斗专家配枪）
+
+适配 `cw_kk_rx_ak27`（`role.Chaos_Raid_Specialist` 制式武器，BO7 Kite 模型），同样配发给 CI 护送小组指挥官与 GRU-CI 支援指挥官。珍珠白防尘盖配经典 `XX`、描边交叉 X、准星图标与 3 道粉彩镭射条，下机匣与握把采用碳黑撞色，弹匣、护木、枪托侧面同步覆盖，自带珠光高光反射。
+
+![AK-27 印花集，GMod 三视图](preview/ak27-printstream.jpg)
+
+完整细节、配件/职业影响范围与包体瘦身记录： [安装与改动说明](docs/ak27-printstream/安装与改动.md) · [体积优化对比](docs/ak27-printstream/体积优化对比.md) · [第一人称实拍](docs/ak27-printstream/preview/handheld.jpg)
+
 ---
 
 ## 🛠️ 安装指南
@@ -82,9 +92,10 @@
 
 ### 前置依赖
 
-本合集仅提供材质替换文件，运行时需要挂载原版 RX 武器与共享材质资源（正常进服通常已自动订阅）：
+本合集仅提供材质替换文件，运行时需要挂载对应的原版 RX 武器/材质内容包与共享资源（正常进服通常已自动订阅）：
 
-- [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114) — 三款武器的模型、动画与基础法线贴图
+- [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114) — 沙漠之鹰、SQ300、法玛斯的模型、动画与基础法线贴图
+- [Weapon Material Content](https://steamcommunity.com/sharedfiles/filedetails/?id=3400209684)（`3400209684`，`[RXSEND Content]Weapon Material Content`）— **AK-27** 的 BO7 Kite 模型与基础材质运行依赖
 - [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871) — SQ300 机械瞄具沿用的共享高光与光照贴图
 
 ### 方式一：Windows 一键脚本安装（推荐）
@@ -96,16 +107,18 @@
 # 1. 交互式选择要安装的涂装包
 powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1
 
-# 2. 一键安装全部 3 款印花集（默认安装 ZIP 目录版，体积最小）
+# 2. 一键安装全部 4 款印花集（默认安装 ZIP 目录版，体积最小）
 powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs all
 
-# 3. 仅安装指定枪型（可选：deagle, sq300, famas）
+# 3. 仅安装指定枪型（可选：deagle, sq300, famas, ak27）
 powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs deagle,famas
+# 安装 AK-27 单枪：
+powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs ak27
 
 # 4. 安装为 GMA 单文件版（自动清理同枪型的旧目录版避免双格式冲突）
 powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs all -Format gma
 
-# 5. 使用已下载到本地的发布目录离线安装（支持单枪 ZIP/GMA 或三枪合集 ZIP）
+# 5. 使用已下载到本地的发布目录离线安装（支持单枪 ZIP/GMA 或四枪合集 ZIP）
 powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs all -LocalDir "D:\Downloads\printstream"
 
 # 6. 仅检测当前 addons 目录中的同路径枪械涂装冲突（同时扫描目录与 .gma）
@@ -117,7 +130,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1
 
 ### 方式二：手动下载与安装
 
-1. 从上方表格或 [Releases 页面](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest) 下载 **三枪合集 ZIP**、单枪 **ZIP** 或单枪 **GMA**。
+1. 从上方表格或 [Releases 页面](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/releases/latest) 下载 **四枪合集 ZIP**、单枪 **ZIP** 或单枪 **GMA**。
 2. **若使用 ZIP（目录版）**：解压后，将里面包含 `addon.json` 和 `materials/` 的涂装文件夹放进 `GarrysMod/garrysmod/addons/`（不要把合集根目录的 `安装说明.txt` 放入 `addons/`，也不要多套一层外层目录）。确认层级如下：
 
 ```text
@@ -130,7 +143,10 @@ GarrysMod/
       ├─ SQ300 印花集 花纹版/
       │  ├─ addon.json
       │  └─ materials/
-      └─ 法玛斯印花集 细节版/
+      ├─ 法玛斯印花集 细节版/
+      │  ├─ addon.json
+      │  └─ materials/
+      └─ AK-27 印花集/
          ├─ addon.json
          └─ materials/
 ```
@@ -186,12 +202,27 @@ GarrysMod/
 
 </details>
 
+
+<details>
+<summary><strong>AK-27 · CS2 印花集版（13 个材质文件）</strong></summary>
+
+- **Addon 文件夹 / GMA**：`AK-27 印花集` / `ak27-printstream.gma`（发行 ZIP 文件名为 `ak27-printstream.zip`）
+- **覆盖原武器材质（`materials/bo7/kite/`）**：
+  - 上机匣 `kite_rec_1.vmt` + `kite_rec_1_rgb.vtf`；下机匣 `kite_rec_2.vmt` + `kite_rec_2_rgb.vtf`
+  - 护木外壳 `bar/kite_b_d_hg.vmt` + `bar/kite_b_d_hg_rgb.vtf`
+  - 弹匣 `mag/kite_m_d.vmt` + `mag/kite_m_d_rgb.vtf`；枪托 `sto/kite_s_d.vmt` + `sto/kite_s_d_rgb.vtf`；握把 `psg/kite_p_l.vmt` + `psg/kite_p_l_rgb.vtf`
+- **独立辅助贴图**：
+  - `materials/models/rx_kite_printstream/pearl_spread.vtf`（64×64 珠光高光查找图）
+- **说明**：保留原包 `_n` 法线贴图；机瞄、枪管段、枪口、子弹与可选瞄具/消音器/下挂配件保持原版。同枪型使用者 CI 护送小组指挥官、GRU-CI 支援指挥官也会看到此涂装。
+
+</details>
+
 ---
 
 ## ✅ 验证范围与完整性校验
 
-- **包体与载荷校验**：本次发行已逐文件核对全部 7 个发布包（3 个单枪 ZIP、3 个单枪 GMA、1 个三枪合集 ZIP）的 SHA-256 哈希、GMAD v3 文件头与材质载荷一致性，确认三款涂装共计 20 个材质文件**路径互不重叠**。
-- **游戏测试边界**：三款涂装均已在独立 Garry's Mod 单人环境中检查第一人称与世界模型表现；**RXSend / MIO 联机服的实际挂载与配件组合效果待服内实测**。如在服内遇到贴图、反光或配件异常，欢迎通过 [Issue 模板](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/issues/new/choose) 附截图反馈。
+- **包体与载荷校验**：本次 v1.1.0 发行已通过 `scripts/verify-release.ps1` 核对全部 9 个发布包（4 个单枪 ZIP、4 个单枪 GMA、1 个四枪合集 ZIP）的 SHA-256 哈希、GMAD v3 文件头与材质载荷一致性，确认四款涂装共计 33 个材质文件**路径互不重叠**。安装脚本亦已在临时目录实测合集安装、切换格式与卸载。
+- **游戏测试边界**：四款涂装均已在独立 Garry's Mod 单人环境中检查第一人称与世界模型表现；**RXSend / MIO 联机服的实际挂载与配件组合效果待服内实测**。如在服内遇到贴图、反光或配件异常，欢迎通过 [Issue 模板](https://github.com/huyuchengnb-rgb/rxsend-printstream-packs/issues/new/choose) 附截图反馈。
 - **一键离线校验发布文件**：
 
 ```powershell
@@ -208,7 +239,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\verify-release.ps1 -Dir "<下
 
 请按顺序排查：
 1. **检查目录层级**：目录版必须是 `garrysmod/addons/<涂装文件夹>/materials/...`（且该层可见 `addon.json`），不要多嵌套一层外层目录。
-2. **检查同路径冲突**：确认 `garrysmod/addons/` 中没有其他同样覆盖 `deserteagle` / `sq300` / `famas` 材质的旧涂装文件夹或 `.gma`（可运行 `install-printstream-packs.ps1 -CheckConflicts` 一次扫描所有目录与 `.gma`）。
+2. **检查同路径冲突**：确认 `garrysmod/addons/` 中没有其他同样覆盖 `deserteagle` / `sq300` / `famas` / `bo7/kite` 材质的旧涂装文件夹或 `.gma`（可运行 `install-printstream-packs.ps1 -CheckConflicts` 一次扫描所有目录与 `.gma`）。
 3. **重启游戏**：在游戏运行时拖入 `addons/` 不会重新加载材质，必须完全退出并重启 GMod。
 
 </details>
@@ -223,7 +254,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\verify-release.ps1 -Dir "<下
 <details>
 <summary><strong>出现紫黑格、反光异常或 SQ300 机械瞄具发黑/异常？</strong></summary>
 
-1. 确认已订阅并完整下载 [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)；使用 SQ300 时同时确认已订阅 [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)。
+1. 确认已订阅并完整下载 [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)；使用 SQ300 时同时确认已订阅 [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871)；使用 AK-27 时确认已订阅 [Weapon Material Content](https://steamcommunity.com/sharedfiles/filedetails/?id=3400209684)（`3400209684`）。
 2. 确认涂装包内的 `materials/models/rx_*` 辅助贴图目录已完整解压，未被杀毒软件误删或解压中断。
 3. 运行 `scripts/verify-release.ps1` 核对下载文件的 SHA-256 与载荷完整性。
 
@@ -232,7 +263,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\verify-release.ps1 -Dir "<下
 <details>
 <summary><strong>安装后会影响其他武器、配件、动作或服务器判定吗？</strong></summary>
 
-不会。三款涂装均为纯客户端材质覆盖，仅替换对应枪型的 `.vtf` / `.vmt` 贴图，不修改模型骨架、动作序列、射速或服务端判定。
+不会。四款涂装均为纯客户端材质覆盖，仅替换对应枪型的 `.vtf` / `.vmt` 贴图，不修改模型骨架、动作序列、射速或服务端判定。
 
 </details>
 
@@ -242,5 +273,5 @@ powershell -ExecutionPolicy Bypass -File .\scripts\verify-release.ps1 -Dir "<下
 
 本项目是玩家制作的客户端非商业枪械涂装合集。原武器资源、设计参考与第三方素材的权利归各自权利人所有；完整署名与许可边界见 [`CREDITS.md`](CREDITS.md)，版本变更与完整校验值见 [`CHANGELOG.md`](CHANGELOG.md)。
 
-- **原武器与运行依赖**：模型、动画、UV 与基础材质来自 [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)（上传者：随波逐流）；SQ300 机械瞄具沿用 [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871) 共享贴图。
+- **原武器与运行依赖**：模型、动画、UV 与基础材质来自 [RX Breach Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=3432043114)（上传者：随波逐流）；SQ300 机械瞄具沿用 [RX Breach Characters](https://steamcommunity.com/sharedfiles/filedetails/?id=3432036871) 共享贴图；AK-27 使用 [Weapon Material Content](https://steamcommunity.com/sharedfiles/filedetails/?id=3400209684) 中的 Kite 模型与材质。
 - **印花集设计语言**：参考 JTPNZ 的 [M4A1-S | PRINTSTREAM](https://steamcommunity.com/sharedfiles/filedetails/?id=2111422399) 与 [Desert Eagle | PRINTSTREAM](https://steamcommunity.com/sharedfiles/filedetails/?id=2117463607)；沙漠之鹰局部印刷元素参考本地供体「m4a1s印花集替换FATE（无瞄具圆框）V1.2」并按沙鹰 UV 重新烘焙。

@@ -3,7 +3,7 @@
 .SYNOPSIS
     校验 RXSend / MIO 枪械印花集美化包全部发布资产的完整性、载荷一致性与零冲突状态。
 .DESCRIPTION
-    核对本地目录中的 3 个单枪 ZIP、3 个单枪 GMA、1 个三枪合集 ZIP 与 SHA256SUMS.txt，
+    核对本地目录中的 4 个单枪 ZIP、4 个单枪 GMA、1 个四枪合集 ZIP 与 SHA256SUMS.txt，
     检查归档与 GMAD v3 文件头完整性、addon.json、全部预期材质文件、ZIP/GMA/合集三端材质载荷一致性，
     以及跨枪型零路径冲突。
 .EXAMPLE
@@ -69,6 +69,27 @@ $ExpectedPacks = @(
             "materials/models/weapons/famas/famas_diff.vmt",
             "materials/models/weapons/famas/famas_diff_metal.vmt",
             "materials/models/rx_famas_printstream/pearl_spread.vtf"
+        )
+    },
+    @{
+        Label         = "AK-27 · CS2 印花集版"
+        Zip           = "ak27-printstream.zip"
+        Gma           = "ak27-printstream.gma"
+        AddonFolder   = "AK-27 印花集"
+        ExpectedFiles = @(
+            "materials/bo7/kite/bar/kite_b_d_hg.vmt",
+            "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf",
+            "materials/bo7/kite/kite_rec_1.vmt",
+            "materials/bo7/kite/kite_rec_1_rgb.vtf",
+            "materials/bo7/kite/kite_rec_2.vmt",
+            "materials/bo7/kite/kite_rec_2_rgb.vtf",
+            "materials/bo7/kite/mag/kite_m_d.vmt",
+            "materials/bo7/kite/mag/kite_m_d_rgb.vtf",
+            "materials/bo7/kite/psg/kite_p_l.vmt",
+            "materials/bo7/kite/psg/kite_p_l_rgb.vtf",
+            "materials/bo7/kite/sto/kite_s_d.vmt",
+            "materials/bo7/kite/sto/kite_s_d_rgb.vtf",
+            "materials/models/rx_kite_printstream/pearl_spread.vtf"
         )
     }
 )
@@ -294,12 +315,12 @@ foreach ($pack in $ExpectedPacks) {
     }
 }
 
-# 3. 检查三枪合集 ZIP
+# 3. 检查四枪合集 ZIP
 Write-Host ""
-Write-Host "=== 检查三枪合集 ($CollectionZip) ===" -ForegroundColor White
+Write-Host "=== 检查四枪合集 ($CollectionZip) ===" -ForegroundColor White
 $collPath = Join-Path $ResolvedDir $CollectionZip
 if (-not (Test-Path -LiteralPath $collPath)) {
-    Write-Host "  [FAIL] 缺少三枪合集：$collPath" -ForegroundColor Red
+    Write-Host "  [FAIL] 缺少四枪合集：$collPath" -ForegroundColor Red
     $HasError = $true
 } else {
     if (-not (Verify-FileHash -FileName $CollectionZip -FullPath $collPath)) {
@@ -338,9 +359,9 @@ if (-not (Test-Path -LiteralPath $collPath)) {
             $collMaps[$pack.AddonFolder] = $subMap
         }
         $collMB = [Math]::Round((Get-Item -LiteralPath $collPath).Length / 1MB, 2)
-        Write-Host "  [OK]   合集结构完整 | 包含 3 个独立 addon 目录 | 大小：$collMB MB" -ForegroundColor Green
+        Write-Host "  [OK]   合集结构完整 | 包含 $($ExpectedPacks.Count) 个独立 addon 目录 | 大小：$collMB MB" -ForegroundColor Green
     } catch {
-        Write-Host "  [FAIL] 读取三枪合集失败：$($_.Exception.Message)" -ForegroundColor Red
+        Write-Host "  [FAIL] 读取四枪合集失败：$($_.Exception.Message)" -ForegroundColor Red
         $HasError = $true
     } finally {
         if ($null -ne $zip) { $zip.Dispose() }
@@ -357,7 +378,7 @@ if ($conflicts.Count -gt 0) {
     }
     $HasError = $true
 } else {
-    Write-Host "  [OK]   三款涂装零路径冲突（共检查 $($PathOwners.Count) 个独立材质文件）" -ForegroundColor Green
+    Write-Host "  [OK]   四款涂装零路径冲突（共检查 $($PathOwners.Count) 个独立材质文件）" -ForegroundColor Green
 }
 
 Write-Host ""
@@ -366,5 +387,5 @@ if ($HasError) {
     exit 1
 }
 
-Write-Host "全部 7 个发布包（3 ZIP + 3 GMA + 1 合集）校验通过！" -ForegroundColor Green
+Write-Host "全部 9 个发布包（4 ZIP + 4 GMA + 1 合集）校验通过！" -ForegroundColor Green
 exit 0

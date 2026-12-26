@@ -1,0 +1,77 @@
+{
+  "roundtrip_matches": true,
+  "folder_file_count": 14,
+  "material_file_count": 13,
+  "gma_title": "AK-27 印花集",
+  "addon_tree": {
+    "addon.json": {
+      "bytes": 84,
+      "sha256": "d3057fa2fc57645bc7807f7a937b4fe7ebcaacef8c3704410c065e892ebb2e29"
+    },
+    "materials/bo7/kite/bar/kite_b_d_hg.vmt": {
+      "bytes": 397,
+      "sha256": "e94ab424441889e40c870472609b5f61c3fdcf6a820abd1f62c3ce0576023d9e"
+    },
+    "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "a6341f3f7387d725ef2d2da321c21b9619b195b4844150f50c2c26d2186633f2"
+    },
+    "materials/bo7/kite/kite_rec_1.vmt": {
+      "bytes": 387,
+      "sha256": "99b7c395f7a05a477abacb772a47092fa8315ae03f0d1fbed995f82a84892684"
+    },
+    "materials/bo7/kite/kite_rec_1_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "465e140d51d67422a5fc9bd724f7bcaec1fc24280355ff563ec81a2a68cbc900"
+    },
+    "materials/bo7/kite/kite_rec_2.vmt": {
+      "bytes": 387,
+      "sha256": "b23c88de6f2b2f8c903a5ad9fe92e7c4237c2ee472eab5df7f40805852e10faa"
+    },
+    "materials/bo7/kite/kite_rec_2_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "a5e834facf87dbfb4f54775c77d1c10d6183e867311a17beaaa4fb6a4e0ca516"
+    },
+    "materials/bo7/kite/mag/kite_m_d.vmt": {
+      "bytes": 391,
+      "sha256": "4f3f6ab31360d2af2e9327959cb03adf7b39a7afb1ba9115cd8ec3cf1c66884a"
+    },
+    "materials/bo7/kite/mag/kite_m_d_rgb.vtf": {
+      "bytes": 699248,
+      "sha256": "fdb2b6ecd2b64edd625a9a32e0732c8728b972500a0cbd001ff956f8d3100c8f"
+    },
+    "materials/bo7/kite/psg/kite_p_l.vmt": {
+      "bytes": 391,
+      "sha256": "cb009a5061edba64f20ae3b4daa8cb6f9a8ef63a7f907266842d823b87ff40c2"
+    },
+    "materials/bo7/kite/psg/kite_p_l_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "d065b862eb6f18fd5f76121b2bfe1ed4d7699565ae3220f58e0db7b72ee1a64b"
+    },
+    "materials/bo7/kite/sto/kite_s_d.vmt": {
+      "bytes": 391,
+      "sha256": "9b51f2b4f7ea64f2d1a36d79bf9122e4139cdefb410332d9734609516fb1ce37"
+    },
+    "materials/bo7/kite/sto/kite_s_d_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "db99e7278bb50c8c664513300bdcc075dec601af9494a5b031a159e9c6f1de01"
+    },
+    "materials/models/rx_kite_printstream/pearl_spread.vtf": {
+      "bytes": 5712,
+      "sha256": "b0a1c93a36e13e3c84c481507364454fea1a8aa85d25f816e999a0360e71a8ed"
+    }
+  },
+  "archives": {
+    "AK-27 印花集.zip": {
+      "bytes": 1129990,
+      "sha256": "a6e39a6537153239f8e6f97f8a3f04b7bd102de26979274cb7176e7c5e84494e",
+      "size_mb": 1.08
+    },
+    "AK-27 印花集.gma": {
+      "bytes": 7699922,
+      "sha256": "5943cc352738116db7f73bf9eb07afc5ffc136d4c14686aa5e5df205bf5f8eb3",
+      "size_mb": 7.34
+    }
+  },
+  "installed_to_live_addons": true
+}

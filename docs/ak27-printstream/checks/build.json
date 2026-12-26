@@ -1,0 +1,442 @@
+{
+  "materials": {
+    "kite_rec_1": {
+      "vmt": "materials/bo7/kite/kite_rec_1.vmt",
+      "vtf": "materials/bo7/kite/kite_rec_1_rgb.vtf",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "covered_texels_at_output": 597018,
+      "left_right_shared_texels": 45892,
+      "consistent_side_texels": 374727,
+      "graphic_texels": 20309,
+      "placement": {
+        "side_1": [
+          {
+            "kind": "barcode_center",
+            "u": 1.275,
+            "z": 0.96
+          },
+          {
+            "kind": "badge",
+            "u": 2.715,
+            "z": 1.005
+          },
+          {
+            "kind": "xx",
+            "u": 3.96,
+            "z": 1.005
+          },
+          {
+            "kind": "reticle",
+            "u": 5.415,
+            "z": 1.065
+          },
+          {
+            "kind": "reticle",
+            "u": 6.015,
+            "z": 0.765
+          },
+          {
+            "kind": "triple",
+            "u": 7.935,
+            "z": 1.005
+          },
+          {
+            "kind": "foil_h",
+            "u": 8.865,
+            "z": 0.96
+          },
+          {
+            "kind": "pixels",
+            "u": 7.395,
+            "z": 0.525
+          }
+        ],
+        "side_-1": [
+          {
+            "kind": "barcode_center",
+            "u": 1.275,
+            "z": 0.96
+          },
+          {
+            "kind": "badge",
+            "u": 2.715,
+            "z": 1.005
+          },
+          {
+            "kind": "xx",
+            "u": 3.96,
+            "z": 1.005
+          },
+          {
+            "kind": "reticle",
+            "u": 5.415,
+            "z": 1.005
+          },
+          {
+            "kind": "reticle",
+            "u": 6.075,
+            "z": 1.005
+          },
+          {
+            "kind": "triple",
+            "u": 6.855,
+            "z": 1.005
+          },
+          {
+            "kind": "foil_h",
+            "u": 8.325,
+            "z": 0.96
+          },
+          {
+            "kind": "pixels",
+            "u": 7.395,
+            "z": 0.705
+          }
+        ]
+      },
+      "bumpmap_vtf": "materials/bo7/kite/kite_rec_1_n.vtf"
+    },
+    "kite_rec_2": {
+      "vmt": "materials/bo7/kite/kite_rec_2.vmt",
+      "vtf": "materials/bo7/kite/kite_rec_2_rgb.vtf",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "covered_texels_at_output": 610154,
+      "left_right_shared_texels": 112048,
+      "consistent_side_texels": 340443,
+      "graphic_texels": 5267,
+      "placement": {
+        "side_1": [
+          {
+            "kind": "barcode_center",
+            "u": 4.325,
+            "z": -0.55
+          },
+          {
+            "kind": "reticle",
+            "u": 5.85,
+            "z": -0.44
+          },
+          {
+            "kind": "foil_v",
+            "u": 6.7,
+            "z": -0.44
+          }
+        ],
+        "side_-1": [
+          {
+            "kind": "barcode_center",
+            "u": 4.265,
+            "z": -0.49
+          },
+          {
+            "kind": "reticle",
+            "u": 5.85,
+            "z": -0.44
+          },
+          {
+            "kind": "foil_v",
+            "u": 6.7,
+            "z": -0.44
+          }
+        ]
+      },
+      "bumpmap_vtf": "materials/bo7/kite/kite_rec_2_n.vtf"
+    },
+    "kite_b_d_hg": {
+      "vmt": "materials/bo7/kite/bar/kite_b_d_hg.vmt",
+      "vtf": "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "covered_texels_at_output": 634957,
+      "left_right_shared_texels": 311747,
+      "consistent_side_texels": 347399,
+      "graphic_texels": 5738,
+      "placement": {
+        "shared": [
+          {
+            "kind": "foil_v",
+            "u": 2.455,
+            "z": -0.045
+          },
+          {
+            "kind": "xx",
+            "u": 5.83,
+            "z": 0.12
+          },
+          {
+            "kind": "barcode_center",
+            "u": 7.3,
+            "z": 0.165
+          },
+          {
+            "kind": "reticle",
+            "u": 1.045,
+            "z": 0.165
+          },
+          {
+            "kind": "triple",
+            "u": 4.3,
+            "z": 0.105
+          },
+          {
+            "kind": "pixels",
+            "u": 7.75,
+            "z": -0.3
+          },
+          {
+            "kind": "hatch",
+            "u": 3.565,
+            "z": -0.315
+          }
+        ]
+      },
+      "bumpmap_vtf": "materials/bo7/kite/bar/kite_b_d_hg_n.vtf"
+    },
+    "kite_m_d": {
+      "vmt": "materials/bo7/kite/mag/kite_m_d.vmt",
+      "vtf": "materials/bo7/kite/mag/kite_m_d_rgb.vtf",
+      "source_size": [
+        512,
+        1024
+      ],
+      "output_size": [
+        512,
+        1024
+      ],
+      "covered_texels_at_output": 366775,
+      "left_right_shared_texels": 174190,
+      "consistent_side_texels": 228166,
+      "graphic_texels": 25288,
+      "placement": {
+        "shared": [
+          {
+            "kind": "foil_h",
+            "u": -0.01,
+            "z": -1.75
+          },
+          {
+            "kind": "xx",
+            "u": 0.005,
+            "z": -2.47
+          },
+          {
+            "kind": "barcode_center",
+            "u": -0.295,
+            "z": -3.235
+          },
+          {
+            "kind": "pixels",
+            "u": -0.85,
+            "z": -3.94
+          },
+          {
+            "kind": "pixels",
+            "u": 0.71,
+            "z": -3.94
+          },
+          {
+            "kind": "badge",
+            "u": 0.005,
+            "z": -4.375
+          }
+        ]
+      },
+      "bumpmap_vtf": "materials/bo7/kite/mag/kite_m_d_n.vtf"
+    },
+    "kite_s_d": {
+      "vmt": "materials/bo7/kite/sto/kite_s_d.vmt",
+      "vtf": "materials/bo7/kite/sto/kite_s_d_rgb.vtf",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "covered_texels_at_output": 570547,
+      "left_right_shared_texels": 180446,
+      "consistent_side_texels": 269463,
+      "graphic_texels": 4796,
+      "placement": {
+        "shared": [
+          {
+            "kind": "xx",
+            "u": -5.5,
+            "z": -0.14
+          },
+          {
+            "kind": "foil_h",
+            "u": -5.42,
+            "z": 0.3
+          },
+          {
+            "kind": "barcode_center",
+            "u": -3.15,
+            "z": -0.22
+          },
+          {
+            "kind": "badge",
+            "u": -2.15,
+            "z": -0.14
+          }
+        ]
+      },
+      "bumpmap_vtf": "materials/bo7/kite/sto/kite_s_d_n.vtf"
+    },
+    "kite_p_l": {
+      "vmt": "materials/bo7/kite/psg/kite_p_l.vmt",
+      "vtf": "materials/bo7/kite/psg/kite_p_l_rgb.vtf",
+      "source_size": [
+        1024,
+        1024
+      ],
+      "output_size": [
+        1024,
+        1024
+      ],
+      "covered_texels_at_output": 596014,
+      "left_right_shared_texels": 262255,
+      "consistent_side_texels": 363850,
+      "graphic_texels": 16642,
+      "placement": {
+        "shared": [
+          {
+            "kind": "reticle",
+            "u": -0.855,
+            "z": -0.995
+          },
+          {
+            "kind": "barcode_center",
+            "u": -0.9,
+            "z": -1.67
+          },
+          {
+            "kind": "foil_h",
+            "u": -0.855,
+            "z": -2.39
+          },
+          {
+            "kind": "xx",
+            "u": -0.885,
+            "z": -3.035
+          }
+        ]
+      },
+      "bumpmap_vtf": "materials/bo7/kite/psg/kite_p_l_n.vtf"
+    }
+  },
+  "sources": {},
+  "unmodified_dependencies": {
+    "materials/bo7/kite/kite_rec_iro.vmt": {
+      "bytes": 1256,
+      "sha256": "73272671321944390c5db6613143f57bd8efd366e155bf92fc56496da129b56a"
+    },
+    "materials/bo7/kite/kite_rec_iro_rgb.vtf": {
+      "bytes": 699248,
+      "sha256": "f47f40b73885fd22f3897c614e05a1420f0566dc61cf5cf38ed7e7960e59051f"
+    },
+    "materials/bo7/kite/bar/kite_b_d.vmt": {
+      "bytes": 1159,
+      "sha256": "238263640880f248d230b3c1ccd72372fe27fe606764431c95a643d5aa53efe6"
+    },
+    "materials/bo7/kite/bar/kite_b_d_rgb.vtf": {
+      "bytes": 699248,
+      "sha256": "6a42363e33d4a84c5772eedaa8754824ae627afc684663b09ec30f5ff94d4984"
+    },
+    "materials/bo7/kite/bar/kite_b_muz.vmt": {
+      "bytes": 1161,
+      "sha256": "7d14890624469aa264f2fc83adfed010943e50f224cd7a2aa3c116c72f19c8de"
+    },
+    "materials/bo7/kite/bar/kite_b_muz_rgb.vtf": {
+      "bytes": 349776,
+      "sha256": "017320f3c5f4ecc341c6977f4f0435d54f37e8574fc7f0fc290149e95bd6d376"
+    },
+    "materials/bo7/kite/mag/762s.vmt": {
+      "bytes": 1279,
+      "sha256": "de227ccb3b9e04c416e2c4d91663253b1ae80c6382c56514630491c691ded970"
+    },
+    "materials/bo7/kite/mag/762s_rgb.vtf": {
+      "bytes": 349776,
+      "sha256": "a94460a744ceb16f71cf3e271ad9bdf7a0c0cc8ab4329689e8fc92f17d9a9a6c"
+    }
+  },
+  "addon_files": {
+    "materials/models/rx_kite_printstream/pearl_spread.vtf": {
+      "bytes": 5712,
+      "sha256": "b0a1c93a36e13e3c84c481507364454fea1a8aa85d25f816e999a0360e71a8ed"
+    },
+    "materials/bo7/kite/kite_rec_1_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "465e140d51d67422a5fc9bd724f7bcaec1fc24280355ff563ec81a2a68cbc900"
+    },
+    "materials/bo7/kite/kite_rec_1.vmt": {
+      "bytes": 387,
+      "sha256": "99b7c395f7a05a477abacb772a47092fa8315ae03f0d1fbed995f82a84892684"
+    },
+    "materials/bo7/kite/kite_rec_2_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "a5e834facf87dbfb4f54775c77d1c10d6183e867311a17beaaa4fb6a4e0ca516"
+    },
+    "materials/bo7/kite/kite_rec_2.vmt": {
+      "bytes": 387,
+      "sha256": "b23c88de6f2b2f8c903a5ad9fe92e7c4237c2ee472eab5df7f40805852e10faa"
+    },
+    "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "a6341f3f7387d725ef2d2da321c21b9619b195b4844150f50c2c26d2186633f2"
+    },
+    "materials/bo7/kite/bar/kite_b_d_hg.vmt": {
+      "bytes": 397,
+      "sha256": "e94ab424441889e40c870472609b5f61c3fdcf6a820abd1f62c3ce0576023d9e"
+    },
+    "materials/bo7/kite/mag/kite_m_d_rgb.vtf": {
+      "bytes": 699248,
+      "sha256": "fdb2b6ecd2b64edd625a9a32e0732c8728b972500a0cbd001ff956f8d3100c8f"
+    },
+    "materials/bo7/kite/mag/kite_m_d.vmt": {
+      "bytes": 391,
+      "sha256": "4f3f6ab31360d2af2e9327959cb03adf7b39a7afb1ba9115cd8ec3cf1c66884a"
+    },
+    "materials/bo7/kite/sto/kite_s_d_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "db99e7278bb50c8c664513300bdcc075dec601af9494a5b031a159e9c6f1de01"
+    },
+    "materials/bo7/kite/sto/kite_s_d.vmt": {
+      "bytes": 391,
+      "sha256": "9b51f2b4f7ea64f2d1a36d79bf9122e4139cdefb410332d9734609516fb1ce37"
+    },
+    "materials/bo7/kite/psg/kite_p_l_rgb.vtf": {
+      "bytes": 1398352,
+      "sha256": "d065b862eb6f18fd5f76121b2bfe1ed4d7699565ae3220f58e0db7b72ee1a64b"
+    },
+    "materials/bo7/kite/psg/kite_p_l.vmt": {
+      "bytes": 391,
+      "sha256": "cb009a5061edba64f20ae3b4daa8cb6f9a8ef63a7f907266842d823b87ff40c2"
+    },
+    "addon.json": {
+      "bytes": 84,
+      "sha256": "d3057fa2fc57645bc7807f7a937b4fe7ebcaacef8c3704410c065e892ebb2e29"
+    }
+  }
+}

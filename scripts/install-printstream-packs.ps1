@@ -4,7 +4,7 @@
     RXSend / MIO 枪械印花集美化包 Windows 一键安装、冲突检测与卸载脚本。
 .DESCRIPTION
     自动定位 Steam 下的 GarrysMod\garrysmod\addons 目录，支持从 GitHub Releases 下载或读取本地
-    ZIP / GMA / 三枪合集包，自动核对 SHA-256、同时扫描目录与 .gma 中的同路径旧涂装冲突，
+    ZIP / GMA / 四枪合集包，自动核对 SHA-256、同时扫描目录与 .gma 中的同路径旧涂装冲突，
     并按正确层级安装（切换 ZIP/GMA 格式时自动清理另一种格式的本合集旧文件）。
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1
@@ -12,6 +12,8 @@
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs all
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs deagle,famas
+.EXAMPLE
+    powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs ak27
 .EXAMPLE
     powershell -ExecutionPolicy Bypass -File .\scripts\install-printstream-packs.ps1 -Packs all -Format gma
 .EXAMPLE
@@ -124,6 +126,44 @@ $Catalog = @(
             "materials/models/weapons/famas/famas_diff.vtf",
             "materials/models/weapons/famas/famas_diff.vmt",
             "materials/models/weapons/famas/famas_diff_metal.vmt"
+        )
+    },
+    [PSCustomObject]@{
+        Id            = "ak27"
+        Aliases       = @("ak27", "ak-27")
+        Weapon        = "AK-27"
+        Edition       = "CS2 印花集版"
+        Zip           = "ak27-printstream.zip"
+        Gma           = "ak27-printstream.gma"
+        AddonFolder   = "AK-27 印花集"
+        ExpectedFiles = @(
+            "materials/bo7/kite/bar/kite_b_d_hg.vmt",
+            "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf",
+            "materials/bo7/kite/kite_rec_1.vmt",
+            "materials/bo7/kite/kite_rec_1_rgb.vtf",
+            "materials/bo7/kite/kite_rec_2.vmt",
+            "materials/bo7/kite/kite_rec_2_rgb.vtf",
+            "materials/bo7/kite/mag/kite_m_d.vmt",
+            "materials/bo7/kite/mag/kite_m_d_rgb.vtf",
+            "materials/bo7/kite/psg/kite_p_l.vmt",
+            "materials/bo7/kite/psg/kite_p_l_rgb.vtf",
+            "materials/bo7/kite/sto/kite_s_d.vmt",
+            "materials/bo7/kite/sto/kite_s_d_rgb.vtf",
+            "materials/models/rx_kite_printstream/pearl_spread.vtf"
+        )
+        OverrideFiles = @(
+            "materials/bo7/kite/bar/kite_b_d_hg.vmt",
+            "materials/bo7/kite/bar/kite_b_d_hg_rgb.vtf",
+            "materials/bo7/kite/kite_rec_1.vmt",
+            "materials/bo7/kite/kite_rec_1_rgb.vtf",
+            "materials/bo7/kite/kite_rec_2.vmt",
+            "materials/bo7/kite/kite_rec_2_rgb.vtf",
+            "materials/bo7/kite/mag/kite_m_d.vmt",
+            "materials/bo7/kite/mag/kite_m_d_rgb.vtf",
+            "materials/bo7/kite/psg/kite_p_l.vmt",
+            "materials/bo7/kite/psg/kite_p_l_rgb.vtf",
+            "materials/bo7/kite/sto/kite_s_d.vmt",
+            "materials/bo7/kite/sto/kite_s_d_rgb.vtf"
         )
     }
 )
@@ -352,7 +392,7 @@ function Resolve-SelectedPacks([string[]]$RawPacks, [bool]$IsUninstallMode) {
         }
         $match = $Catalog | Where-Object { $_.Aliases -contains $norm } | Select-Object -First 1
         if ($null -eq $match) {
-            throw "未知的枪型标识：$t（可选：deagle, sq300, famas, all）"
+            throw "未知的枪型标识：$t（可选：deagle, sq300, famas, ak27, all）"
         }
         if ($seenIds.Add($match.Id)) { $selected += $match }
     }
@@ -555,7 +595,7 @@ try {
                 } elseif (Test-Path -LiteralPath $localColl) {
                     $sourceZip = $localColl
                     $assetName = $CollectionZip
-                    Write-Host "  [本地] 使用三枪合集包：$CollectionZip" -ForegroundColor Cyan
+                    Write-Host "  [本地] 使用合集包：$CollectionZip" -ForegroundColor Cyan
                 } else {
                     throw "本地目录中未找到 $($item.Zip) 或 $CollectionZip"
                 }
